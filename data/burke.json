@@ -1,0 +1,2058 @@
+{
+  "id": "burke",
+  "unit": "Unit I",
+  "title": "Edmund Burke: A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+  "shortTitle": "Burke: The Sublime",
+  "texts": [
+    "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful (1757) — Part 1: Sec VII, XVIII; Part 2: Sec I–VIII; Part 3: Sec XXVII"
+  ],
+  "hook": "Why do we pay money to watch horror movies and ride terrifying rollercoasters? In 1757, a 28-year-old Edmund Burke cracked this puzzle: when danger and terror stay at a safe distance, they stop being pure panic and turn into 'delight'—the core of the Sublime.",
+  "warmup": {
+    "watch": "Only 11 short sections are in your DU syllabus (Part 1: Sec VII & XVIII; Part 2: Sec I–VIII; Part 3: Sec XXVII). For Part B Q4(b), you MUST connect Burke's 'terror' and 'sublime' to at least one literary text (like Frankenstein, Paradise Lost, Jane Eyre, or Tintern Abbey).",
+    "inOneMinute": [
+      "Burke shifts criticism from strict classical rules to psychology (how a reader's mind and body actually react to art and nature).",
+      "The Sublime is the strongest emotion the mind can feel, rooted in pain, danger, and our instinct for self-preservation (staying alive).",
+      "Horror Movie Analogy: Real danger is 'simply terrible,' but danger viewed from a safe distance produces 'delight' (relief mixed with awe)—never 'positive pleasure.'",
+      "The peak passion of the Sublime is Astonishment (a state where the soul freezes with horror), and its ruling principle is always Terror.",
+      "Obscurity beats clearness: what we cannot see clearly scares us more, which is why Poetry (suggestive words) is stronger than Painting (clear images).",
+      "Key sources of the Sublime: Power (wild, uncontrollable force like storms, lions, or God), Privation (Vacuity, Darkness, Solitude, Silence), Vastness (and extreme Littleness), and Infinity.",
+      "Sublime vs. Beautiful are opposites: the Sublime is vast, dark, rough, and based on pain; the Beautiful is small, light, smooth, and based on pleasure."
+    ]
+  },
+  "author": {
+    "life": [
+      "Edmund Burke (1729–1797) was an Anglo-Irish philosopher, writer, and Member of Parliament in Britain.",
+      "Born in Dublin and educated at Trinity College, Dublin, he moved to London to study law before turning to literature and politics.",
+      "In 1756, he published A Vindication of Natural Society (a satirical attack on radical rationalism).",
+      "In 1757, at just 28, he published A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful anonymously; it became an instant hit.",
+      "Later, he became famous as a conservative political thinker, opposing the French Revolution in Reflections on the Revolution in France (1790)."
+    ],
+    "context": [
+      "Burke wrote inside the 18th-century British empiricist tradition (following John Locke and David Hume), arguing that all ideas come from sensory experience, not innate rules.",
+      "Before Burke, Longinus (1st century CE, On the Sublime) treated the sublime mainly as an elevated, noble style of writing.",
+      "Burke changed the game: he located the sublime in external objects (mountains, storms, darkness) and in the observer's psychological and bodily response.",
+      "His work paved the way for Immanuel Kant's Critique of Judgment (1790) and directly shaped British Romantic poetry (Wordsworth, Coleridge, Shelley) and Gothic fiction (Mary Shelley, Charlotte Brontë)."
+    ],
+    "bigIdeas": [
+      "Survival Beats Comfort (Seatbelt Rule): Self-preservation (fear of pain or death) always triggers stronger emotions than society or love (pleasure).",
+      "Toothache vs. Ice Cream (Delight vs. Pleasure): Delight is NOT positive pleasure (like eating ice cream). Delight is the sharp relief felt when pain or danger stops or stays at a safe distance.",
+      "Jumpscare Freeze (Terror & Astonishment): Terror is the 'ruling principle' of the sublime. At full force, it causes Astonishment—a mental freeze where the soul stops reasoning.",
+      "Foggy Alley vs. Bright Classroom (Obscurity > Clearness): What we cannot see clearly scares us more. That is why suggestive Poetry moves us more than clear Painting ('a clear idea is... a little idea').",
+      "Wild Lion vs. Farm Horse (Power): Useful, tamed strength (a horse or ox) is never sublime. Only wild, threatening Power (lions, kings, God) triggers sublime awe.",
+      "Empty Midnight Stadium (Privation, Vastness & Infinity): Total absence—Vacuity, Darkness, Solitude, Silence—plus Vastness (deep drops) and Infinity ('delightful horror') overwhelm human scale.",
+      "Black & White Paint on One Canvas (Sublime vs. Beautiful): The Sublime (vast, rough, dark, pain-based) and the Beautiful (small, smooth, bright, pleasure-based) are opposites that never merge."
+    ]
+  },
+  "works": [
+    {
+      "name": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "fullText": "",
+      "basics": [
+        "Published: 1757 (second, expanded edition with an Introduction on Taste in 1759).",
+        "Prescribed Syllabus Scope: Part 1 (Sections VII, XVIII); Part 2 (Sections I–VIII); Part 3 (Section XXVII).",
+        "Method: Empirical psychology (studying how senses, nerves, and passions react to objects).",
+        "Core Binary: The Sublime (rooted in pain and terror) vs. The Beautiful (rooted in pleasure and love)."
+      ],
+      "summary": [
+        "Burke begins by dividing human passions into two main drives: self-preservation (avoiding pain and death) and society (seeking company, love, and pleasure). In Part 1, Section VII, he argues that ideas of pain and danger are far more powerful than ideas of pleasure. Anything that excites terror or operates like terror is a source of the Sublime. However, real, immediate danger simply hurts or panics us. Only when danger is kept at a safe distance does it create 'delight'—the unique thrill of the Sublime.",
+        "In Part 1, Section XVIII ('The Recapitulation'), Burke sharpens the difference between 'delight' and 'positive pleasure.' Positive pleasure comes directly from pleasant things (like sweetness or beauty), whereas delight comes from the removal or distancing of pain. He also links beauty to two social drives: the 'society of sex' (love mixed with lust, aimed at human beauty) and the 'great society' (general tenderness toward people and animals). Alongside these, he explains 'sympathy' (putting ourselves in another's shoes to feel what they feel).",
+        "In Part 2, Burke maps the psychology and causes of the Sublime. In Sections I–II, he names Astonishment—a state where the soul freezes with horror—as its highest passion, and declares Terror its 'ruling principle.' Even Greek and Latin etymology (word origins) uses the same words for fear and awe. In Sections III–IV, he argues that Obscurity deepens terror, making suggestive Poetry far more emotionally powerful than clear Painting.",
+        "In Sections V–VIII of Part 2, Burke lists four major sources of the sublime. First is Power: we only fear what can hurt us, so wild animals, kings, and an all-powerful God inspire sublime terror. Second is Privation (absence): Vacuity, Darkness, Solitude, and Silence are all terrifying and great. Third is Vastness: huge dimensions—especially deep precipices—overwhelm the eye, while infinite smallness (microscopic littleness) achieves a similar effect. Fourth is Infinity: endless space or endlessly repeated sounds fill the mind with 'delightful horror.'",
+        "Finally, in Part 3, Section XXVII, Burke places the Sublime and the Beautiful side by side. While earlier critics blurred them together, Burke insists they are opposite in nature. The Sublime is vast, rough, dark, heavy, and founded on pain. The Beautiful is small, smooth, bright, delicate, and founded on pleasure. Even if both appear in the same object, they remain two completely distinct ideas."
+      ],
+      "partByPart": [
+        {
+          "part": "Part 1, Section VII: Of the Sublime",
+          "explain": "Burke defines the Sublime as the strongest emotion the mind can feel, caused by ideas of pain, danger, and terror. Pain is always stronger than pleasure. Like watching a shark from behind thick aquarium glass, danger gives no delight when it presses too closely, but at a safe distance it becomes 'delightful.'"
+        },
+        {
+          "part": "Part 1, Section XVIII: The Recapitulation",
+          "explain": "Burke summarizes Part 1. He strictly separates 'delight' (the thrill from distanced pain/danger, rooted in self-preservation) from 'positive pleasure' (like eating ice cream, rooted in pleasure). He also outlines beauty's social passions: love mixed with lust ('society of sex'), general affection ('great society'), and 'sympathy' (sharing others' feelings)."
+        },
+        {
+          "part": "Part 2, Section I: Of the Passion Caused by the Sublime",
+          "explain": "The primary passion caused by the sublime is Astonishment. In astonishment, all motions of the soul pause with some degree of horror. The mind is so completely filled with the sublime object that it cannot think of anything else or reason about it."
+        },
+        {
+          "part": "Part 2, Section II: Terror",
+          "explain": "Fear or terror robs the mind of all power to act and reason. Burke calls terror 'in all cases whatsoever... the ruling principle of the sublime.' He proves this through etymology (word origins): Greek and Latin use the same words (like deinos or stupor) for both terror and awe/admiration."
+        },
+        {
+          "part": "Part 2, Section III: Obscurity",
+          "explain": "To make anything truly terrible, obscurity (unclearness) is essential. When we know the full extent of a danger, fear shrinks; ghosts and monsters scare us because we cannot clearly see or measure them. Burke cites Milton's blurry, terrifying portrait of Death in Paradise Lost, Book II."
+        },
+        {
+          "part": "Part 2, Section IV: Clearness and Obscurity (Poetry vs. Painting)",
+          "explain": "Burke challenges Horace's rule that sight moves us more than hearing. Clear images (like paintings) limit the imagination: 'A clear idea is therefore another name for a little idea.' Poetry uses words to create obscure, boundless impressions (like in the Book of Job), giving it greater power over the passions than painting."
+        },
+        {
+          "part": "Part 2, Section V: Power",
+          "explain": "Burke declares, 'I know of nothing sublime which is not some modification of power.' Pain comes from a superior force. Wild beasts (lions, tigers, panthers, rhinoceroses, wolves) are sublime, whereas tamed, useful animals (horses, oxen, dogs) are not. Sovereign kings ('dread majesty') and God are sublime because of their infinite power—even joy in God is mixed with 'trembling.'"
+        },
+        {
+          "part": "Part 2, Section VI: Privation",
+          "explain": "Privation means the total absence of something normal. Burke states: 'All general privations are great, because they are all terrible.' He names four great privations: Vacuity (emptiness), Darkness (absence of light), Solitude (absence of company), and Silence (absence of sound), citing Virgil's Aeneid (Book VI)."
+        },
+        {
+          "part": "Part 2, Section VII: Vastness",
+          "explain": "Greatness of dimension is a major cause of the sublime. Looking down from a steep precipice strikes us even harder than looking up at the same height (depth > height > length). Remarkably, extreme littleness—imagining tiny, infinitely divisible creatures—also triggers the sublime because the mind cannot grasp the limit."
+        },
+        {
+          "part": "Part 2, Section VIII: Infinity",
+          "explain": "Infinity fills the mind with 'delightful horror,' which Burke calls the truest test of the sublime. Because our eyes cannot see the end of infinite objects—or repeated sensations ('artificial infinite')—the imagination stretches endlessly, creating an intense, almost maddening awe."
+        },
+        {
+          "part": "Part 3, Section XXVII: The Sublime and Beautiful Compared",
+          "explain": "Burke draws a sharp contrast between the Sublime and the Beautiful. Sublime objects are vast, rough, rugged, dark, heavy, and rooted in pain. Beautiful objects are small, smooth, polished, light, delicate, and rooted in pleasure. Even if both appear in one object, they remain completely separate ideas."
+        }
+      ],
+      "devices": [
+        {
+          "device": "Empirical Psychology",
+          "example": "Pain is a stronger emotion than pleasure; fear robs the mind of reasoning.",
+          "effect": "Grounds literary aesthetics in human biology and nervous response rather than abstract classical rules."
+        },
+        {
+          "device": "Etymological Proof",
+          "example": "Greek and Latin terms linking terror with admiration.",
+          "effect": "Uses ancient language history to prove that fear and awe have always been psychologically linked."
+        },
+        {
+          "device": "Binary Contrast (Antithesis)",
+          "example": "Vast vs. small; rough vs. smooth; pain vs. pleasure.",
+          "effect": "Clearly separates the Sublime from the Beautiful so critics stop confusing the two."
+        },
+        {
+          "device": "Literary & Biblical Exemplification",
+          "example": "Milton's Death (Paradise Lost II), Book of Job, Virgil's Aeneid (Book VI).",
+          "effect": "Proves that verbal obscurity beats visual clarity in real literary masterpieces."
+        },
+        {
+          "device": "Animal & Everyday Analogies",
+          "example": "Wild lion/wolf vs. tamed ox/horse/dog.",
+          "effect": "Makes the abstract idea of 'power' concrete by showing that usefulness destroys sublimity."
+        }
+      ],
+      "solSays": [
+        "Burke writes in the empiricist tradition of Locke and Hume, treating aesthetic ideas as products of sensory experience rather than innate rules.",
+        "Unlike Longinus (1st century CE), who tied the sublime mainly to elevated literary style and the author's noble spirit, Burke locates the sublime in external natural objects and the reader's psychological terror.",
+        "The SOL commentary notes that Burke carefully separates 'delight' (which comes from distanced pain and self-preservation) from 'positive pleasure' (which comes from agreeable things).",
+        "SOL highlights Burke's reversal of Horace's Ars Poetica: verbal art (poetry) outperforms visual art (painting) precisely because words leave room for obscurity and imagination.",
+        "Regarding God and power, SOL explains that Burke refutes those who see God purely through calm benevolence; infinite power always carries an element of trembling awe.",
+        "SOL emphasizes that while Burke believes in objective qualities within objects (like vastness, darkness, or smoothness), he also maps the subjective mental response of astonishment.",
+        "Samuel Johnson praised Burke's Enquiry as 'an example of true criticism' (recorded in Boswell's Life of Johnson), and the treatise directly influenced Immanuel Kant and the Romantic poets.",
+        "In its closing summary, SOL notes that Burke, like Hume, upholds universal standards of taste: objective criteria of beauty and sublimity exist beyond personal preference, though better-informed critics judge more reliably."
+      ]
+    }
+  ],
+  "keyLines": [
+    {
+      "lines": "Whatever is fitted in any sort to excite the ideas of pain, and danger, that is to say, whatever is in any sort terrible, or is conversant about terrible objects, or operates in a manner analogous to terror, is a source of the sublime",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 1, Section VII",
+      "priority": 3,
+      "meaning": "Anything that triggers thoughts of pain, danger, or fear—even indirectly—can produce the sublime.",
+      "analysis": "This is Burke's foundational definition of the sublime. He shifts aesthetics away from pleasant harmony toward our survival instinct and fear.",
+      "rtcTemplate": "IDENTIFY: This foundational definition appears in Part 1, Section VII ('Of the Sublime') of Edmund Burke's A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful (1757). CONTEXT: Burke is investigating the psychological origin of our strongest aesthetic emotions, dividing human drives into self-preservation and society. MEANING: He argues that anything linked to pain, danger, or terror acts as a trigger for the sublime. COMMENT: (1) Burke grounds aesthetics in empirical psychology rather than classical style rules. (2) Self-preservation is stronger than social pleasure, making pain more powerful than joy. (3) The phrase 'analogous to terror' allows art and literature to evoke sublimity without real physical harm. (4) This paved the way for Romantic nature poetry and Gothic horror. CONCLUSION: By linking art's highest thrill to danger, Burke redefined 18th-century literary criticism.",
+      "themes": [
+        "Terror & Safe Distance",
+        "Psychological Aesthetics"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "that is, it is productive of the strongest emotion which the mind is capable of feeling.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 1, Section VII",
+      "priority": 2,
+      "meaning": "The sublime creates a more intense mental and emotional shock than any pleasant or beautiful experience.",
+      "analysis": "Burke ranks pain-based emotions above pleasure-based ones. Even the greatest physical pleasure cannot match the intensity of extreme torment or terror.",
+      "rtcTemplate": "IDENTIFY: These words follow Burke's opening definition of the sublime in Part 1, Section VII of A Philosophical Enquiry (1757). CONTEXT: Having linked the sublime to pain and terror, Burke explains why this emotion outranks all others. MEANING: The sublime generates the most powerful feeling the human mind can experience. COMMENT: (1) Burke argues that torment is always sharper than pleasure. (2) Beauty pleases gently, whereas the sublime overwhelms. (3) This explains why tragic or terrifying literature leaves a deeper mark than light comedy. (4) It establishes a clear emotional hierarchy between the sublime and the beautiful. CONCLUSION: Intensity, not comfort, defines the sublime for Burke.",
+      "themes": [
+        "Psychological Aesthetics",
+        "Sublime vs. Beautiful"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "When danger or pain press too nearly, they are incapable of giving any delight, and are simply terrible; but at certain distances, and with certain modifications, they may be, and they are delightful",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 1, Section VII",
+      "priority": 3,
+      "meaning": "Real, immediate danger is pure panic, but danger viewed from a safe distance turns into a thrilling 'delight.'",
+      "analysis": "This is the 'safe distance' rule—like watching a storm from inside a warm room. Without distance, there is no art or delight, only survival panic.",
+      "rtcTemplate": "IDENTIFY: This crucial qualification comes from Part 1, Section VII of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: After claiming that pain and terror cause the sublime, Burke solves an obvious puzzle: why don't we enjoy getting hurt? MEANING: Immediate danger is purely terrifying, but distanced danger produces 'delight.' COMMENT: (1) Safe distance is the necessary condition for aesthetic enjoyment. (2) Literature and painting naturally provide this buffer between the reader and the threat. (3) Burke coins 'delight' here to avoid calling this thrill ordinary pleasure. (4) This explains our fascination with tragedies, shipwrecks, and Gothic monsters. CONCLUSION: Safe distance transforms raw fear into sublime art.",
+      "themes": [
+        "Terror & Safe Distance",
+        "Delight vs. Pleasure"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "I have made use of the word Delight to express the sensation which accompanies the removal of pain or danger",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 1, Section XVIII",
+      "priority": 3,
+      "meaning": "Delight is not ordinary happiness; it is the intense relief felt when pain or danger is kept away or removed.",
+      "analysis": "In 'The Recapitulation,' Burke guards his key term. He insists 'delight' (from pain's removal) is totally different from 'positive pleasure' (from pleasant things).",
+      "rtcTemplate": "IDENTIFY: This clarification appears in Part 1, Section XVIII ('The Recapitulation') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: Summarizing Part 1, Burke separates the passions of self-preservation from those of society and beauty. MEANING: He defines 'delight' specifically as the feeling that follows the removal or distancing of pain. COMMENT: (1) Positive pleasure (like sweetness) requires no prior pain. (2) Delight is a negative pleasure—it depends on threat or pain being held back. (3) Because self-preservation is stronger than social love, delight feels deeper than ordinary pleasure. (4) Keeping these terms separate prevents confusing the sublime with the beautiful. CONCLUSION: Burke's strict vocabulary gives psychological precision to 18th-century aesthetics.",
+      "themes": [
+        "Delight vs. Pleasure",
+        "Psychological Aesthetics"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "The passion caused by the great and sublime in nature, when those causes operate most powerfully, is Astonishment; and astonishment is that state of the soul, in which all its motions are suspended, with some degree of horror.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section I",
+      "priority": 3,
+      "meaning": "When the sublime hits at full force, it freezes the mind in Astonishment—a state of shocked awe mixed with horror.",
+      "analysis": "Asked in DU PYQ Q1(b). Astonishment is the highest effect of the sublime; lesser effects are admiration, reverence, and respect.",
+      "rtcTemplate": "IDENTIFY: This key statement opens Part 2, Section I ('Of the Passion Caused by the Sublime') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: Having defined the sublime through pain and safe distance in Part 1, Burke now examines the exact mental state it triggers. MEANING: At peak power, the sublime produces Astonishment, freezing all mental activity in a mix of awe and horror. COMMENT: (1) Astonishment is involuntary; the mind is completely filled by the object and cannot think of anything else. (2) Reason is temporarily paralyzed—showing Burke's shift away from Neoclassical rationalism. (3) Lower degrees of this passion produce admiration, reverence, and respect. (4) This concept later shaped Romantic encounters with vast nature, as in Wordsworth and Shelley. CONCLUSION: Astonishment captures the overwhelming, mind-stopping power of the sublime.",
+      "themes": [
+        "Psychological Aesthetics",
+        "Terror & Safe Distance"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "No passion so effectually robs the mind of all its powers of acting and reasoning as fear.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section II",
+      "priority": 3,
+      "meaning": "Fear is the strongest mental blocker; it strips away our ability to think clearly or take action.",
+      "analysis": "Burke uses this psychological fact to explain why fear/terror produces Astonishment. Because fear anticipates pain, it dominates the brain.",
+      "rtcTemplate": "IDENTIFY: This observation opens Part 2, Section II ('Terror') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: Burke is explaining why Astonishment suspends all motions of the soul. MEANING: Fear paralyses both action and rational thought more completely than any other emotion. COMMENT: (1) Fear works by anticipating future pain, making it urgent and inescapable. (2) It explains how the sublime bypasses cool, logical judgment. (3) Even great size (like a vast ocean) becomes truly sublime when it carries an edge of fear. (4) This anti-rationalist insight bridged 18th-century empiricism and Romanticism. CONCLUSION: By showing fear's grip on reason, Burke proves why terror rules the sublime.",
+      "themes": [
+        "Terror & Safe Distance",
+        "Psychological Aesthetics"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Indeed terror is in all cases whatsoever, either more openly or latently, the ruling principle of the sublime.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section II",
+      "priority": 3,
+      "meaning": "Whether obvious or hidden, terror is always the core engine behind every sublime experience.",
+      "analysis": "Asked in DU PYQ Q4(b). Burke backs this up by noting that ancient Greek and Latin use the same words for both terror and admiration.",
+      "rtcTemplate": "IDENTIFY: This famous thesis appears in Part 2, Section II ('Terror') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: Burke is proving that Astonishment and awe are inseparable from fear. MEANING: Terror—either openly felt or quietly lurking beneath—is the controlling force of all sublimity. COMMENT: (1) 'Latently' is key: even calm awe before a mountain or ocean hides a quiet sense of human vulnerability. (2) Burke cites Greek and Latin vocabulary where single words mean both dread and wonder. (3) This separates Burke from Longinus, who linked the sublime to noble elevation rather than fear. (4) Literary texts like Frankenstein and Paradise Lost confirm how terror fuels sublime power. CONCLUSION: Terror is the universal root of Burke's sublime.",
+      "themes": [
+        "Terror & Safe Distance",
+        "Psychological Aesthetics"
+      ],
+      "askedInPYQ": true
+    },
+    {
+      "lines": "To make any thing very terrible, obscurity seems in general to be necessary.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section III",
+      "priority": 3,
+      "meaning": "Things scare us most when we cannot see them clearly or measure their exact danger.",
+      "analysis": "Once we know the full size and shape of a threat, much of our fear vanishes. Darkness, fog, and mystery keep the imagination terrified.",
+      "rtcTemplate": "IDENTIFY: This principle opens Part 2, Section III ('Obscurity') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: After establishing terror as the ruling principle of the sublime, Burke asks what makes an object maximally terrible. MEANING: Darkness, vagueness, and uncertainty are essential for deep terror. COMMENT: (1) Clear knowledge lets the mind measure a threat and calm down. (2) Ghost stories and despotic rulers use secrecy and night to amplify dread. (3) Burke praises Milton's description of Death in Paradise Lost (Book II) for its shadowy, shapeless terror. (4) This rule became the blueprint for Gothic fiction's dark castles and hidden monsters. CONCLUSION: Obscurity multiplies terror by letting the imagination fear the worst.",
+      "themes": [
+        "Obscurity & Verbal Power",
+        "Terror & Safe Distance"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "It is one thing to make an idea clear, and another to make it affecting to the imagination.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section IV",
+      "priority": 3,
+      "meaning": "Clarity helps the intellect understand something, but vagueness and suggestion move the emotions far more.",
+      "analysis": "Burke separates logical clarity from emotional power. Art aims to move passions, not draw a neat geometry diagram.",
+      "rtcTemplate": "IDENTIFY: This distinction appears in Part 2, Section IV ('Of the Difference Between Clearness and Obscurity with Regard to the Passions') of Burke's A Philosophical Enquiry (1757). CONTEXT: Burke is challenging the common belief that clear, vivid images are always best in art. MEANING: Making something easy to picture is completely different from making it emotionally powerful. COMMENT: (1) Clarity satisfies reason, while obscurity stirs imagination and passion. (2) This directly challenges Neoclassical demands for neatness and lucidity. (3) It explains why suggestive poetry hits harder than a detailed painting of hell. (4) Burke values emotional impact ('affecting') over visual accuracy. CONCLUSION: Emotional force, not visual clarity, is the true test of sublime art.",
+      "themes": [
+        "Obscurity & Verbal Power",
+        "Psychological Aesthetics"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "A clear idea is therefore another name for a little idea.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section IV",
+      "priority": 3,
+      "meaning": "Anything we can grasp completely is small and limited; true greatness always escapes full understanding.",
+      "analysis": "One of Burke's sharpest epigrams. If your mind can draw neat borders around an idea, it cannot feel infinite or sublime.",
+      "rtcTemplate": "IDENTIFY: This punchy epigram comes from Part 2, Section IV of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: Comparing visual clarity with poetic obscurity, Burke argues that the human mind respects what it cannot fully contain. MEANING: Any idea that is totally clear is also small and bounded, lacking sublime grandeur. COMMENT: (1) The mind feels superior to things it can easily measure. (2) Sublimity requires something larger than our mental grasp, gesturing toward infinity. (3) Burke uses this to defend Milton and the Book of Job against literal-minded critics. (4) It marks a major break from Enlightenment faith in total clarity. CONCLUSION: By equating clarity with smallness, Burke crowns obscurity as the heart of great poetry.",
+      "themes": [
+        "Obscurity & Verbal Power",
+        "Vastness & Infinity"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "poetry, with all its obscurity, has a more general as well as a more powerful dominion over the passions than the other art.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section IV",
+      "priority": 2,
+      "meaning": "Because poetry uses words that suggest rather than show clearly, it moves human emotions more deeply than painting.",
+      "analysis": "Burke directly reverses Horace's famous claim (Ars Poetica) that what we see strikes us more than what we hear.",
+      "rtcTemplate": "IDENTIFY: This verdict concludes Burke's comparison of poetry and painting in Part 2, Section IV of A Philosophical Enquiry (1757). CONTEXT: Rebutting Horace's view that sight is stronger than hearing, Burke compares painted scenes with verbal descriptions. MEANING: Poetry's very obscurity gives it wider and deeper control over human emotions than visual painting. COMMENT: (1) A painting locks an image into fixed shapes and colours, limiting imagination. (2) Words trigger associations, sound, and mystery without drawing exact borders. (3) Burke cites the Book of Job's terrifying night vision to show words outperforming paint. (4) This elevates literature as the supreme medium for the sublime. CONCLUSION: Verbal obscurity makes poetry the most emotionally commanding art.",
+      "themes": [
+        "Obscurity & Verbal Power"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "I know of nothing sublime which is not some modification of power.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section V",
+      "priority": 3,
+      "meaning": "Every sublime experience involves some form of superior force that could potentially overpower or hurt us.",
+      "analysis": "Pain is always inflicted by a superior power. Thus, power, strength, violence, and terror are tightly linked in the human mind.",
+      "rtcTemplate": "IDENTIFY: This bold claim opens Part 2, Section V ('Power') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: Moving from emotional conditions to physical causes, Burke examines why strength inspires awe. MEANING: Nothing can feel sublime unless it expresses some form of superior power. COMMENT: (1) Pain never happens willingly; it is forced on us by a stronger agent. (2) Wild power (lions, tigers, wolves) is sublime, while tamed power (oxen, horses, dogs) is merely useful. (3) Political power makes kings 'dread majesty,' and divine power makes God sublime. (4) Power becomes sublime only when it carries the threat of danger, not mere utility. CONCLUSION: Uncontrolled power is a primary engine of the sublime.",
+      "themes": [
+        "Power & Privation",
+        "Terror & Safe Distance"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "if we rejoice, we rejoice with trembling",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section V",
+      "priority": 2,
+      "meaning": "Even when believers feel joy in God's goodness, His infinite power still inspires awe and fear.",
+      "analysis": "Echoing Psalm 2:11, Burke argues against thinkers who claim we can contemplate God without any fear. Infinite power always includes terror.",
+      "rtcTemplate": "IDENTIFY: This biblical echo appears in Part 2, Section V ('Power') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: Burke is refuting philosophers who argue that God's benevolence removes all fear from religious contemplation. MEANING: Human joy before an all-powerful Deity is always mixed with trembling awe. COMMENT: (1) Burke notes that in the Bible, God appears through terrifying signs like earthquakes and burning bushes. (2) While rejecting the Latin maxim that fear invented religion, he agrees terror is built into reverence. (3) Benevolence alone cannot erase the mind's awareness of infinite power. (4) This links religious awe directly to Burke's psychology of the sublime. CONCLUSION: Even the highest spiritual joy retains an edge of sublime terror.",
+      "themes": [
+        "Power & Privation",
+        "Terror & Safe Distance"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "All general privations are great, because they are all terrible; Vacuity, Darkness, Solitude, and Silence.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section VI",
+      "priority": 3,
+      "meaning": "Total absences—emptiness, pitch dark, complete loneliness, and dead silence—feel grand because they terrify us.",
+      "analysis": "Privation means the lack of something normal. Burke's four classic privations became staples of Gothic and Romantic writing.",
+      "rtcTemplate": "IDENTIFY: This famous list appears in Part 2, Section VI ('Privation') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: After discussing active power, Burke turns to how the mere absence of things can trigger the sublime. MEANING: Universal absences—emptiness, darkness, solitude, and silence—are sublime because they are terrifying. COMMENT: (1) Darkness strips away sight, leaving us vulnerable to unseen dangers. (2) Solitude and silence cut off human help and sensory reassurance. (3) Burke quotes Virgil's Aeneid (Book VI) on the silent, shadowy underworld to prove his point. (4) These four privations directly shape scenes like the red-room in Jane Eyre or the Arctic in Frankenstein. CONCLUSION: Even nothingness becomes sublime when it threatens human security.",
+      "themes": [
+        "Power & Privation",
+        "Obscurity & Verbal Power"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Greatness of dimension is a powerful cause of the sublime.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section VII",
+      "priority": 2,
+      "meaning": "Enormous physical size—like vast oceans, skies, or mountains—naturally overwhelms the senses and triggers sublimity.",
+      "analysis": "Burke breaks dimension into length, height, and depth, arguing that looking down into a deep drop strikes us hardest.",
+      "rtcTemplate": "IDENTIFY: This statement opens Part 2, Section VII ('Vastness') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: Having covered power and privation, Burke examines physical scale as a source of the sublime. MEANING: Huge scale is one of the strongest triggers of sublime awe. COMMENT: (1) Burke ranks dimensions: depth strikes harder than height, and height harder than length. (2) Smooth, unbroken surfaces look larger than broken, busy ones. (3) Paradoxically, Burke adds that extreme smallness (microscopic life) also feels sublime. (4) Vastness connects directly to Romantic landscapes like Mont Blanc and the Alps. CONCLUSION: Physical scale—whether huge or tiny—stretches the mind toward the sublime.",
+      "themes": [
+        "Vastness & Infinity"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "we are more struck at looking down from a precipice, than at looking up at an object of an equal height",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section VII",
+      "priority": 2,
+      "meaning": "Gazing down into a deep drop feels more terrifying and sublime than gazing up at a tall tower of the exact same size.",
+      "analysis": "Looking down triggers a physical fear of falling, proving Burke's rule that terror is what gives vastness its real punch.",
+      "rtcTemplate": "IDENTIFY: This comparison appears in Part 2, Section VII ('Vastness') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: Burke is comparing the effects of length, height, and depth on the human observer. MEANING: Depth produces a stronger sublime shock than an equal amount of height. COMMENT: (1) Looking down activates immediate bodily fear of falling and death. (2) This confirms that terror, not mere measurement, drives the sublime. (3) Burke honestly admits he is not completely sure of the exact mechanical reason, showing his empirical caution. (4) It explains why abysses and chasms dominate Gothic and Romantic imagery. CONCLUSION: Depth's link to danger makes it the grandest dimension of vastness.",
+      "themes": [
+        "Vastness & Infinity",
+        "Terror & Safe Distance"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "the last extreme of littleness is in some measure sublime likewise",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section VII",
+      "priority": 2,
+      "meaning": "Objects so tiny we can barely imagine them—like microscopic creatures—also trigger a sense of the sublime.",
+      "analysis": "A subtle exam point! Both the infinitely huge and the infinitely tiny defeat human measurement, causing astonishment.",
+      "rtcTemplate": "IDENTIFY: This surprising twist appears near the end of Part 2, Section VII ('Vastness') of Burke's A Philosophical Enquiry (1757). CONTEXT: After praising giant dimensions, Burke considers the opposite extreme of physical scale. MEANING: Extreme smallness, when pushed to the edge of imagination, also creates a sublime effect. COMMENT: (1) An infinitely small insect or particle baffles the mind just like a vast galaxy. (2) In both extremes, our senses fail to find a clear limit. (3) However, smallness must be 'the last extreme,' unlike ordinary small things which belong to beauty. (4) This shows Burke's sublime is about overwhelming human perception, not just big size. CONCLUSION: Both the giant and the microscopic can stretch the mind into sublimity.",
+      "themes": [
+        "Vastness & Infinity"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "Infinity has a tendency to fill the mind with that sort of delightful horror, which is the most genuine effect, and truest test of the sublime.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section VIII",
+      "priority": 3,
+      "meaning": "Endlessness creates 'delightful horror,' which Burke calls the purest proof of a true sublime experience.",
+      "analysis": "Notice the famous phrase 'delightful horror.' Because our minds cannot find a boundary in endless space or repeated sounds, we feel awe.",
+      "rtcTemplate": "IDENTIFY: This defining sentence opens Part 2, Section VIII ('Infinity') of Edmund Burke's A Philosophical Enquiry (1757). CONTEXT: Having examined vastness, Burke turns to boundlessness—where the eye or mind can see no end. MEANING: Infinity produces 'delightful horror,' the truest test of the sublime. COMMENT: (1) 'Delightful horror' fuses Burke's two core ideas: terror and safe distance. (2) Even finite things can feel infinite through endless repetition (like a long row of pillars or tolling bells). (3) Burke notes that fixing the mind endlessly on one idea can even resemble madness. (4) Infinity bridges physical vastness and psychological awe. CONCLUSION: Endless, uncontainable experience is the ultimate hallmark of Burke's sublime.",
+      "themes": [
+        "Vastness & Infinity",
+        "Delight vs. Pleasure"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "sublime objects are vast in their dimensions, beautiful ones comparatively small: beauty should be smooth and polished; the great, rugged and negligent",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 3, Section XXVII",
+      "priority": 3,
+      "meaning": "The sublime and the beautiful have opposite physical traits: huge, rough, and wild vs. small, smooth, and neat.",
+      "analysis": "In this key comparison section, Burke uses 'great' as a synonym for 'sublime' to sharpen the contrast with beauty.",
+      "rtcTemplate": "IDENTIFY: This contrast appears in Part 3, Section XXVII ('The Sublime and Beautiful Compared') of Burke's A Philosophical Enquiry (1757). CONTEXT: After analyzing beauty throughout Part 3, Burke places it directly beside the sublime to end critical confusion. MEANING: Sublime things are huge and rough, while beautiful things are small, smooth, and polished. COMMENT: (1) Smoothness relaxes the nerves (pleasure), whereas roughness jars and excites them (pain/awe). (2) Burke also contrasts darkness/gloom (sublime) with brightness/delicacy (beautiful). (3) Earlier critics often used 'sublime' and 'beautiful' interchangeably; Burke separates them cleanly. (4) This binary shaped Romantic poetry's split between gentle landscapes and wild Alps. CONCLUSION: Physical opposites reflect two completely different emotional roots.",
+      "themes": [
+        "Sublime vs. Beautiful"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "They are indeed ideas of a very different nature, one being founded on pain, the other on pleasure",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 3, Section XXVII",
+      "priority": 3,
+      "meaning": "Even if beauty and sublimity appear in the same object, they remain completely separate feelings rooted in pleasure and pain.",
+      "analysis": "Burke's closing verdict in Part 3, Section XXVII: mixing black and white makes grey, but pain-based awe and pleasure-based love never merge into one.",
+      "rtcTemplate": "IDENTIFY: This concluding judgment comes from Part 3, Section XXVII ('The Sublime and Beautiful Compared') of Burke's A Philosophical Enquiry (1757). CONTEXT: Burke admits that a single object (like a dramatic landscape) can hold both sublime and beautiful features. MEANING: Despite appearing together, the sublime and the beautiful are fundamentally different ideas—one rooted in pain, the other in pleasure. COMMENT: (1) Pain and pleasure are opposite poles of human nervous experience. (2) Coexistence in one object does not mean they are the same emotion. (3) Beauty belongs to social tenderness and love; sublimity belongs to self-preservation and terror. (4) This clear separation became Burke's lasting legacy to aesthetics. CONCLUSION: Burke firmly divides aesthetics into two distinct kingdoms: pleasure (beauty) and pain (sublimity).",
+      "themes": [
+        "Sublime vs. Beautiful",
+        "Psychological Aesthetics"
+      ],
+      "askedInPYQ": false
+    },
+    {
+      "lines": "It is our ignorance of things that causes all our admiration, and chiefly excites our passions.",
+      "work": "A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful",
+      "where": "Part 2, Section IV",
+      "priority": 2,
+      "meaning": "Full knowledge makes an object ordinary and small to the mind. Mystery and partial ignorance spark awe, wonder, and strong emotion.",
+      "analysis": "In Part 2, Section IV, Burke explains why painters often fail when they try to draw terrifying or supernatural subjects clearly—clearness makes monsters look absurd or comical, whereas poets like Milton use suggestive words to keep the reader in productive ignorance.",
+      "rtcTemplate": "IDENTIFY: This line appears in Edmund Burke's A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful (1757), Part 2, Section IV ('Of the difference between Clearness and Obscurity with regard to the passions'). CONTEXT: Burke is comparing how verbal poetry and visual painting affect human emotions, arguing against the neoclassical belief that clarity is always best. MEANING: Complete, clear knowledge shrinks an object to human scale and cools our feelings. Partial ignorance leaves room for imagination, which creates admiration and intense passion. COMMENT: (1) Psychological Principle: The human mind fears and respects what it cannot fully measure or explain. (2) Poetry vs. Painting: Burke notes that painters almost always fail when they depict devils or terrible scenes clearly, because visual precision turns terror into grotesque comedy. (3) Literary Example: Milton's vague, shadowy description of Death in Paradise Lost (Book II) terrifies us precisely because we remain ignorant of Death's exact shape. (4) Influence: This defense of mystery directly inspired Romantic poets and Gothic novelists to value suggestion over photographic detail. CONCLUSION: Burke proves that emotional power in art depends on what is left unseen and unknown rather than what is clearly explained.",
+      "themes": [
+        "Obscurity and Imagination",
+        "Poetry vs. Painting"
+      ],
+      "askedInPYQ": false
+    }
+  ],
+  "themes": [
+    {
+      "name": "Psychological Aesthetics & Self-Preservation",
+      "explain": "Burke shifts criticism from literary rules to how the human mind and body react. Passions tied to self-preservation (avoiding pain and death) are far stronger than passions tied to society and love.",
+      "evidence": [
+        "Part 1, Sec VII: Pain is always stronger than pleasure.",
+        "Part 2, Sec I–II: Astonishment freezes the soul; fear robs the mind of reasoning."
+      ],
+      "connects": "Links Burke to 18th-century empiricism (Locke, Hume) and anticipates modern reader-response criticism."
+    },
+    {
+      "name": "Terror & Safe Distance",
+      "explain": "Terror is the ruling principle of the sublime, but real danger creates only panic. Aesthetic 'delight' happens only when terror is held at a safe distance—like watching a storm from indoors.",
+      "evidence": [
+        "Part 1, Sec VII: Immediate danger is 'simply terrible,' while distanced danger is 'delightful.'",
+        "Part 2, Sec II: Terror is 'in all cases whatsoever... the ruling principle of the sublime.'"
+      ],
+      "connects": "Crucial for PYQ Q4(b) when analyzing Gothic novels (Frankenstein, Jane Eyre) and Romantic nature poetry."
+    },
+    {
+      "name": "Obscurity & Verbal Power",
+      "explain": "What we cannot clearly see scares us more than what we understand. Because poetry suggests through obscure words while painting shows clear shapes, poetry rules the passions more powerfully.",
+      "evidence": [
+        "Part 2, Sec III: Milton's shadowy portrait of Death in Paradise Lost, Book II.",
+        "Part 2, Sec IV: 'A clear idea is therefore another name for a little idea.'"
+      ],
+      "connects": "Reverses Horace's Ars Poetica and champions literature over visual art."
+    },
+    {
+      "name": "Power & Privation",
+      "explain": "Sublimity requires either overwhelming force (Power—wild beasts, kings, God) or overwhelming absence (Privation—Vacuity, Darkness, Solitude, Silence). Both remind humans of their vulnerability.",
+      "evidence": [
+        "Part 2, Sec V: 'I know of nothing sublime which is not some modification of power.'",
+        "Part 2, Sec VI: 'All general privations are great, because they are all terrible.'"
+      ],
+      "connects": "Explains why wild nature and lonely Gothic spaces feel sublime."
+    },
+    {
+      "name": "Vastness & Infinity",
+      "explain": "Enormous scale (especially deep precipices), extreme microscopic littleness, and endlessness ('artificial infinite' or boundless space) defeat human measurement and trigger 'delightful horror.'",
+      "evidence": [
+        "Part 2, Sec VII: Depth strikes harder than height; extreme littleness is also sublime.",
+        "Part 2, Sec VIII: Infinity produces 'delightful horror,' the truest test of the sublime."
+      ],
+      "connects": "Directly shapes Romantic mountain and ocean poetry (Wordsworth, Shelley)."
+    },
+    {
+      "name": "Sublime vs. Beautiful",
+      "explain": "Unlike earlier critics who mixed the terms, Burke treats the Sublime and the Beautiful as opposite ideas: vast, rough, dark, and pain-based vs. small, smooth, bright, and pleasure-based.",
+      "evidence": [
+        "Part 3, Sec XXVII: 'one being founded on pain, the other on pleasure.'",
+        "Part 1, Sec XVIII: Beauty belongs to social love and tenderness, not self-preservation."
+      ],
+      "connects": "Sets up Kant's Critique of Judgment and 19th-century aesthetic debates."
+    }
+  ],
+  "concepts": [
+    {
+      "name": "The Sublime",
+      "role": "Burke's central aesthetic category—the strongest emotion the mind can feel, rooted in pain, danger, and self-preservation.",
+      "details": [
+        "Defined in Part 1, Sec VII as whatever excites ideas of pain, danger, or terror.",
+        "Requires safe distance so panic turns into 'delight.'",
+        "Shifts focus from Longinus's elevated style to external nature and reader psychology."
+      ],
+      "keyQuote": "productive of the strongest emotion which the mind is capable of feeling.",
+      "shortNote": "(1) Definition and Origin: In Part 1, Section VII of A Philosophical Enquiry (1757), Edmund Burke defines the Sublime as 'productive of the strongest emotion which the mind is capable of feeling.' Earlier critics linked it only to grand rhetoric (persuasive style). Burke instead traces the sublime to human psychology and self-preservation (staying alive). Because pain and danger hit our nerves harder than comfort, anything terrible—or similar to terror—becomes a source of the sublime.\n\n(2) Safe Distance and Key Causes: Real, immediate danger gives no aesthetic thrill; when pain presses too closely, it is 'simply terrible.' Like watching a storm from behind thick glass, danger becomes 'delightful' only at a safe distance. In Part 2, Burke maps its major causes: Astonishment (soul-freezing awe), Terror (its ruling principle), and Obscurity (mystery that feeds fear). He also adds Power (wild, divine, or royal force), Privation (Vacuity, Darkness, Solitude, Silence), Vastness (huge scale or extreme littleness), and Infinity.\n\n(3) Significance in Criticism: Burke revolutionized literary criticism by moving from classical rules to empirical psychology (studying how texts affect a reader's nerves). Unlike Longinus (1st century CE), who saw the sublime in noble style, Burke found it in wild nature, darkness, and poetic obscurity. His theory directly inspired Immanuel Kant's Critique of Judgment (1790), Romantic poets like Wordsworth, and Gothic novels like Mary Shelley's Frankenstein. Moreover, Burke shifts criticism from neoclassical rules of art to human psychology and bodily physiology. The Sublime tightens the nerves and suspends rational thought, producing 'astonishment' and 'delight' when danger is viewed from safety, as seen in Milton's Paradise Lost and Mary Shelley's Frankenstein."
+    },
+    {
+      "name": "Delight vs. Positive Pleasure",
+      "role": "Crucial distinction in Part 1 (Sec VII & XVIII) separating the thrill of the sublime from ordinary happiness.",
+      "details": [
+        "Positive pleasure comes directly from pleasant things (sweetness, beauty, love).",
+        "Delight is a relative sensation caused by the removal or safe distancing of pain/danger.",
+        "Delight is stronger than positive pleasure because self-preservation beats social comfort."
+      ],
+      "keyQuote": "I have made use of the word Delight to express the sensation which accompanies the removal of pain or danger",
+      "shortNote": "(1) The Core Difference: In Part 1, Sections VII and XVIII ('The Recapitulation'), Burke separates 'positive pleasure' from 'delight.' Positive pleasure comes directly from agreeable things—like sweet food, smooth beauty, or affectionate company. Delight, by contrast, is not pure pleasure at all; it is the intense relief felt when pain or danger is removed or kept at a safe distance.\n\n(2) Everyday Analogy and Psychology: Think of eating ice cream on a normal afternoon (positive pleasure) versus the sudden relief when a severe toothache stops (delight). Similarly, watching a monster in a movie theatre gives delight because the threat feels real yet stays safely away from your body. Burke ties positive pleasure to 'society' (love and sympathy), whereas delight belongs to 'self-preservation' (surviving threats). Even when love includes a sense of loss, it remains different from pain.\n\n(3) Why It Matters for the Sublime: Without this distinction, Burke's theory would look contradictory—how can frightening art feel good? By coining 'delight' as a separate technical term, Burke proves that the sublime is never comfortable or pretty. Because self-preservation is our strongest instinct, delight grips us deeper than positive pleasure, cleanly separating the Sublime from the Beautiful. In Part 1, Section XVIII, Burke explicitly rejects John Locke's claim that pleasure is merely the removal of pain, insisting that pain and pleasure are both positive, independent sensations. Understanding this split explains why audiences flock to tragedies and Gothic horror: safe distance converts terror into intense, gripping delight."
+    },
+    {
+      "name": "Astonishment",
+      "role": "The highest emotional effect of the sublime (Part 2, Sec I), directly asked in DU PYQ Q1(b).",
+      "details": [
+        "A state of the soul where all mental motions pause with some degree of horror.",
+        "Fills the mind completely, blocking out every other thought or logical argument.",
+        "Lesser degrees of this sublime passion are admiration, reverence, and respect."
+      ],
+      "keyQuote": "The passion caused by the great and sublime in nature, when those causes operate most powerfully, is Astonishment",
+      "shortNote": "(1) Meaning and Definition: In Part 2, Section I of A Philosophical Enquiry, Edmund Burke names Astonishment as the chief passion caused by the sublime at full power. He defines it as 'that state of the soul, in which all its motions are suspended, with some degree of horror.' It is not gentle wonder or polite curiosity; it is a sudden mental freeze that grips the observer completely.\n\n(2) How It Works on the Mind: When astonishment strikes, the mind is so filled with the terrifying object that it cannot think of anything else. Rational judgment and physical action temporarily shut down. Burke notes that the sublime never waits for cool reasoning—it rushes in with irresistible force. Milder encounters produce subordinate (lesser) degrees of this feeling: admiration, reverence, and respect.\n\n(3) Critical Importance: Astonishment proves Burke's shift from Neoclassical (rule-bound) rationalism to empirical psychology. Earlier critics valued calm, detached judgment, but Burke shows art's highest power actually suspends reason. Tested directly in DU PYQ Q1(b), Astonishment explains Victor Frankenstein facing Mont Blanc, Jane Eyre frozen in the red-room, and Satan meeting Death in Paradise Lost. In Part 2, Section I, Burke ranks Astonishment as the highest effect of the Sublime, above the inferior effects of admiration, reverence, and respect. Because it fills the mind completely, Astonishment bypasses cold logic, proving that Burke's aesthetic theory rests on immediate psychological shock rather than calm neoclassical judgment."
+    },
+    {
+      "name": "Terror",
+      "role": "The 'ruling principle' of the sublime (Part 2, Sec II), directly asked in DU PYQ Q4(b).",
+      "details": [
+        "Robs the mind of all powers of acting and reasoning more effectively than any other passion.",
+        "Operates either openly (ghosts, cliffs) or latently (quiet awe before vast oceans).",
+        "Proven by Greek and Latin words that mean both terror and admiration."
+      ],
+      "keyQuote": "Indeed terror is in all cases whatsoever, either more openly or latently, the ruling principle of the sublime.",
+      "shortNote": "(1) The Ruling Principle: In Part 2, Section II, Burke makes his boldest claim: 'Indeed terror is in all cases whatsoever, either more openly or latently, the ruling principle of the sublime.' No emotion strips the mind of its powers to act and reason as completely as fear. Because fear anticipates pain or death, it hijacks attention, silences logic, and produces the frozen shock of astonishment.\n\n(2) Open vs. Latent Terror: Terror does not always mean screaming in panic. Sometimes it works openly—before a thunderstorm, a wild lion, or Milton's Death. Other times it works 'latently' (quietly beneath the surface)—like feeling human smallness before a vast ocean or mountain. To prove fear and awe are twins, Burke cites Greek and Latin etymology (word origins) where single words mean both dread and admiration.\n\n(3) Literary Relevance (Q4b): Focusing on terror separates Burke from Longinus, who tied sublimity to noble rhetoric. For Burke, even vastness or power only becomes sublime when it carries a hint of threat. In literature, this explains Gothic horror (Jane Eyre's red-room) and Romantic awe (Frankenstein's Arctic wastes), where distanced fear turns into sublime delight. Burke's physiological explanation holds that terror braces the body's fibres and awakens self-preservation, making it far stronger than gentle social pleasures. In literary criticism, this explains the power of Gothic settings—such as the red-room in Jane Eyre or the Arctic chase in Frankenstein—where unseen danger dominates the imagination."
+    },
+    {
+      "name": "Obscurity",
+      "role": "The quality of unclearness or mystery that multiplies terror (Part 2, Sec III).",
+      "details": [
+        "Clear knowledge lets us measure a threat and calm down; obscurity hides its limits.",
+        "Ghosts, spirits, and night dangers terrify because the mind cannot picture them clearly.",
+        "Burke's star literary example is Milton's shadowy description of Death in Paradise Lost, Book II."
+      ],
+      "keyQuote": "To make any thing very terrible, obscurity seems in general to be necessary.",
+      "shortNote": "(1) Why Darkness Scares Us: In Part 2, Section III, Burke argues that 'to make any thing very terrible, obscurity seems in general to be necessary.' In bright daylight, we see an object's exact size and limits, so fear shrinks. Compare a bright classroom with a dark, foggy alley: in the fog, your imagination fills every shadow with unseen danger.\n\n(2) Political and Literary Examples: Burke notes that despotic (tyrannical) rulers and pagan temples used secrecy, curtains, and gloom to command dread and blind obedience. In literature, his star example is John Milton's Death in Book II of Paradise Lost. Milton refuses to give Death a solid outline—calling it a 'shape, / If shape it might be called that shape had none'—leaving everything dark and terrifying.\n\n(3) Impact on Aesthetics: By praising obscurity, Burke overturns the 18th-century Neoclassical obsession with neatness and clarity. Mystery is not a flaw in art; it is the secret engine of the sublime. This insight became the blueprint for Gothic fiction, where locked rooms, veiled portraits, and shadowy monsters terrify readers precisely because they remain half-hidden. Burke notes that despots and ancient temples deliberately use darkness and secrecy to inspire dread and obedience. By showing that mystery heightens fear while bright clarity shrinks it, Part 2, Section III overturns neoclassical demands for lucidity and lays the groundwork for Romantic and Gothic aesthetics."
+    },
+    {
+      "name": "Clearness vs. Obscurity (Poetry vs. Painting)",
+      "role": "Burke's argument in Part 2, Sec IV that verbal poetry moves passions more than visual painting.",
+      "details": [
+        "Rebuts Horace's Ars Poetica claim that sight hits harder than hearing.",
+        "Visual painting locks an image into clear, finite borders—and 'a clear idea is... a little idea.'",
+        "Poetry uses suggestive, obscure words (like the Book of Job) that stretch the imagination."
+      ],
+      "keyQuote": "A clear idea is therefore another name for a little idea.",
+      "shortNote": "(1) Reversing Horace: In Part 2, Section IV, Burke challenges a famous classical rule from Horace's Ars Poetica—that what we see with our eyes makes a far stronger impression than what we hear. Burke argues the exact opposite: poetry (verbal art) has a deeper, wider, and more powerful dominion over human passions than painting (visual art), precisely because poetry is more obscure and suggestive.\n\n(2) Why Clarity Limits Imagination: Burke explains that 'it is one thing to make an idea clear, and another to make it affecting to the imagination.' A painting shows exact colours, sharp lines, and fixed boundaries. Once the eye sees everything clearly, the imagination stops working and feels superior to the bounded image. As Burke famously writes, 'A clear idea is therefore another name for a little idea.' By contrast, words do not draw fixed pictures; they trigger emotions, personal memories, and boundless hints that no paintbrush can ever capture.\n\n(3) Literary Proof: Burke cites the terrifying night-vision in the biblical Book of Job ('In thoughts from the visions of the night... a spirit passed before my face'). No painter could draw that shapeless, trembling spirit without making it look small or silly, yet the poet's words send an instant chill down the spine. By ranking poetry above painting, Burke gave literary criticism a powerful defense of poetic language, ambiguity, and suggestive imagery over literal visual realism. Burke adds that 'our ignorance of things' causes admiration, whereas painters almost always fail when they try to draw terrible subjects clearly. Clear visual outlines turn monsters grotesque, while poetry's suggestive obscurity commands universal emotional power."
+    },
+    {
+      "name": "Power",
+      "role": "A 'capital source of the sublime' (Part 2, Sec V)—force that can inflict pain or command awe.",
+      "details": [
+        "Burke declares: 'I know of nothing sublime which is not some modification of power.'",
+        "Wild animals (lions, wolves) are sublime; tamed, useful animals (horses, oxen, dogs) are not.",
+        "Applies to kings ('dread majesty') and God ('if we rejoice, we rejoice with trembling')."
+      ],
+      "keyQuote": "I know of nothing sublime which is not some modification of power.",
+      "shortNote": "(1) The Link Between Power and Pain: In Part 2, Section V, Burke states flatly: 'I know of nothing sublime which is not some modification of power.' Because pain is never self-chosen—it is always forced on us by a stronger agent—our minds automatically link superior strength, violence, and pain together. Any force that looks capable of hurting or overpowering us becomes a capital source of sublime terror.\n\n(2) Wild vs. Tamed Strength: Burke uses a brilliant animal analogy to prove that physical strength alone is not enough; it must be wild and uncontrolled. A horse or an ox is physically huge and strong, yet neither is sublime because humans harness them for farm work. A wolf, lion, tiger, or panther—even if smaller—is sublime because its untamed power threatens us. In the same way, human kings carry 'dread majesty' when they hold military or sovereign power over life and death.\n\n(3) Divine Power and the Bible: Burke rejects philosophers who claim we can contemplate God purely through calm benevolence without fear. Since God's power is infinite and inescapable, Burke quotes Psalm 2:11: 'if we rejoice, we rejoice with trembling.' In the Bible, God's appearances are marked by earthquakes, burning bushes, and thunder. While Burke rejects the Latin maxim 'primos in orbe deos fecit timor' as the origin of religion, he agrees it proves terror is woven into reverence. Thus, whether natural, royal, or divine, uncontrolled power remains central to the sublime. Burke also links Power to bodily vulnerability: facing superior force reminds us of pain and death, triggering self-preservation. Even when we rejoice before supreme divine power, we 'rejoice with trembling,' showing how awe and fear remain inseparable in Burke's psychology."
+    },
+    {
+      "name": "Privation",
+      "role": "The absence of normal presence—Vacuity, Darkness, Solitude, and Silence (Part 2, Sec VI).",
+      "details": [
+        "Privation means lack or emptiness of a normally present quality.",
+        "Burke lists four great privations: Vacuity, Darkness, Solitude, and Silence.",
+        "Exemplified by Virgil's description of the mouth of Hell in Aeneid, Book VI."
+      ],
+      "keyQuote": "All general privations are great, because they are all terrible; Vacuity, Darkness, Solitude, and Silence.",
+      "shortNote": "(1) Meaning of Privation: In Part 2, Section VI, Burke turns from active forces to total absences. 'Privation' means the state of lacking something normally present—such as light, sound, human company, or solid objects. Burke declares in a famous sentence: 'All general privations are great, because they are all terrible; Vacuity, Darkness, Solitude, and Silence.' Even nothingness, when total and inescapable, becomes a powerful trigger of sublime awe.\n\n(2) Why Emptiness Terrifies: Imagine standing alone at midnight in an empty, pitch-dark football stadium with zero sound. Normally, daylight helps us spot threats, sound warns us of movement, and human company protects us. When all four vanish at once, the mind feels completely exposed and helpless. Darkness hides unseen dangers, dead silence heightens every tiny creak, solitude removes all human help, and vacuity (total emptiness) offers nothing solid to hold onto—activating our deepest survival fears and leaving us vulnerable.\n\n(3) Literary Examples and Legacy: Burke illustrates privation by quoting Virgil's Aeneid (Book VI), where Aeneas enters the silent, shadowy, empty realms of the underworld. In later English literature, Burke's four privations became the standard toolkit of Gothic and Romantic writers: the suffocating solitude of Jane Eyre's red-room, the silent white wastes of the Arctic in Mary Shelley's Frankenstein, and the lonely midnight marshes of Charles Dickens's Great Expectations all draw their chilling power directly from Burkean privation. Because privations strip away familiar sensory landmarks, the mind cannot measure its surroundings and imagines hidden danger. This explains why empty, silent, or pitch-dark spaces in literature—such as lonely moors or darkened chambers—immediately generate Gothic terror."
+    },
+    {
+      "name": "Vastness & Littleness",
+      "role": "Physical scale as a source of the sublime (Part 2, Sec VII)—both huge drops and microscopic extremes.",
+      "details": [
+        "Greatness of dimension (vast oceans, skies, mountains) overwhelms the eye.",
+        "Depth strikes harder than height, and height harder than length (precipice effect).",
+        "The 'last extreme of littleness' (infinite smallness) is also sublime because it defeats measurement."
+      ],
+      "keyQuote": "we are more struck at looking down from a precipice, than at looking up at an object of an equal height",
+      "shortNote": "(1) Vastness and the Three Dimensions: In Part 2, Section VII, Burke identifies 'greatness of dimension' as a powerful cause of the sublime. Vast oceans, mountain ranges, and night skies overwhelm the eye. Comparing length, height, and depth, Burke argues depth strikes hardest: 'we are more struck at looking down from a precipice, than at looking up at an object of an equal height.' Looking down triggers an immediate bodily fear of falling, proving terror powers physical scale.\n\n(2) Smooth vs. Broken Surfaces: Burke also observes that a huge, unbroken surface looks vaster than one broken into small decorations. The eye slides smoothly across it without finding resting points to measure its size. Unbroken continuity therefore deepens the sense of overwhelming scale.\n\n(3) The Paradox of Extreme Littleness: Remarkably, Burke adds that 'the last extreme of littleness is in some measure sublime likewise.' Ordinary small things belong to beauty, yet microscopic creatures or endlessly divided matter baffle the mind just like a vast galaxy. Whenever scale escapes human measurement—whether huge or tiny—the mind feels sublime astonishment. Burke links this effect to physiology: looking across an unbroken expanse or down a sheer precipice strains the eye and nerves, creating sublime tension. Even extreme microscopic littleness achieves a similar effect because infinite smallness defeats human measurement just as completely as cosmic size."
+    },
+    {
+      "name": "Infinity",
+      "role": "Boundlessness and endless repetition (Part 2, Sec VIII), producing 'delightful horror.'",
+      "details": [
+        "Infinity fills the mind with 'delightful horror,' the truest test of the sublime.",
+        "Includes 'artificial infinite'—visual or sound patterns repeated endlessly (pillars, bells).",
+        "Burke links extreme obsession with one endless idea to madness."
+      ],
+      "keyQuote": "Infinity has a tendency to fill the mind with that sort of delightful horror, which is the most genuine effect, and truest test of the sublime.",
+      "shortNote": "(1) Boundlessness and 'Delightful Horror': In Part 2, Section VIII, Burke describes Infinity as a major cause of the sublime. It fills the mind with 'that sort of delightful horror, which is the most genuine effect, and truest test of the sublime.' When the eye or mind cannot find a border—as in endless time or space—the imagination stretches endlessly, uniting terror with safe aesthetic awe.\n\n(2) The Artificial Infinite: An object need not be mathematically endless to feel infinite. Through 'succession and uniformity'—repeating the same shape or sound, like endless temple pillars or a tolling bell—the mind expects the pattern to continue forever. This creates an 'artificial infinite,' as seen in Keats's 'forlorn' tolling like a bell in 'Ode to a Nightingale.'\n\n(3) Psychological Edge (Madness): Burke warns that infinity pushes human senses to their breaking point. He compares unbroken mental fixation on one endless idea to madness, where the mind gets trapped in an endless loop. Thus, infinity stands at the edge of reason, delivering the purest form of sublime delight. Burke connects Infinity to the psychology of expectation: when the mind cannot locate a boundary, it anticipates endless continuation, producing 'delightful horror.' This mechanism explains why repetitive rhythms, endless corridors, and boundless oceans became staple tools of Romantic and Gothic writing."
+    },
+    {
+      "name": "Sublime vs. Beautiful",
+      "role": "Burke's sharp contrast in Part 3, Sec XXVII separating two completely opposite aesthetic ideas.",
+      "details": [
+        "Sublime: vast, rough, rugged, dark, gloomy, massive, founded on pain.",
+        "Beautiful: small, smooth, polished, light, delicate, bright, founded on pleasure.",
+        "Even when both appear in the same object, they remain separate, unmixed ideas."
+      ],
+      "keyQuote": "They are indeed ideas of a very different nature, one being founded on pain, the other on pleasure",
+      "shortNote": "(1) Ending Critical Confusion: Before Burke, many 18th-century writers used 'sublime' and 'beautiful' loosely as synonyms for anything impressive or admirable. In Part 3, Section XXVII ('The Sublime and Beautiful Compared'), Burke draws a sharp, permanent boundary between them. He insists they are 'ideas of a very different nature, one being founded on pain, the other on pleasure.' Beauty belongs to social love and tenderness, while the sublime belongs to self-preservation and terror.\n\n(2) Opposite Physical Qualities: Burke maps their contrasting physical traits side by side, using 'great' as a synonym for 'sublime.' Sublime objects are vast in dimension, rough and rugged in texture, dark and gloomy in colour, and solid or massive in weight. Beautiful objects, by contrast, are comparatively small, smooth and polished, delicate and light, and bright or clear in colour—avoiding sharp angles and sudden jolts. Smoothness relaxes the nerves (pleasure), whereas roughness and gloom shock and tense them (awe).\n\n(3) Coexistence Without Merging: Burke admits that a single work of art or natural scene—such as Wordsworth's 'Tintern Abbey,' where gentle orchards meet 'steep and lofty cliffs'—can contain both sublime and beautiful elements. However, he insists this does not prove they are the same thing, just as black and white remain opposite colours even when placed on the same canvas. This clear polarity became Burke's most lasting contribution to modern aesthetics and Romantic theory. Later critics like Mary Wollstonecraft (1790/1792) noted that Burke's binary reflects 18th-century gender politics, associating the Sublime with masculine strength and Beauty with feminine delicacy. Even so, Burke's sharp physiological contrast between tension and relaxation reshaped modern aesthetics."
+    }
+  ],
+  "applications": [
+    {
+      "name": "Mary Shelley's Frankenstein (1818) — Mont Blanc & the Arctic Wastes",
+      "where": "Volume 2 (Alpine valley / Mer de Glace) and Volume 3 (Arctic ice chase)",
+      "whatHappens": "Victor Frankenstein climbs into the freezing, jagged Alps to escape his guilt, only to meet his giant Creature among the vast icefields; later, both chase each other across the endless, silent Arctic.",
+      "whyItMatters": [
+        "(1) Vastness & Power: Mont Blanc and the Mer de Glace embody Burke's rugged, massive sublime—towering peaks and deep precipices that shrink human pride.",
+        "(2) Privation & Infinity: The Arctic combines Vacuity, Darkness, Solitude, and Silence, stretching endlessly like Burke's 'delightful horror.'",
+        "(3) Terror & Safe Distance: The Creature is both physically powerful and obscure (half-seen in lightning flashes), while readers experience Victor's terror safely through Walton's letters."
+      ],
+      "keyQuote": "The sea of ice... vast and irregular plains of ice, which seemed to have no end."
+    },
+    {
+      "name": "William Wordsworth's 'Tintern Abbey' (1798) — 'A Sense Sublime'",
+      "where": "Lines 1–22 and 93–102 ('steep and lofty cliffs' / 'a sense sublime')",
+      "whatHappens": "Returning to the Wye Valley after five years, Wordsworth describes steep cliffs connecting the quiet landscape with the vast sky, leading to a 'sense sublime' of something far more deeply interfused.",
+      "whyItMatters": [
+        "(1) Sublime vs. Beautiful Together: The gentle pastoral farms and orchards represent Burke's Beautiful, while the 'steep and lofty cliffs' introduce the rugged Sublime—proving Burke's Part 3 Sec XXVII rule that both can coexist in one scene.",
+        "(2) Solitude & Quiet: The 'quiet of the sky' and secluded hermit's cave echo Burke's privations of solitude and silence.",
+        "(3) Safe Distance: Wordsworth's memory ('tranquil restoration') turns past intensity into calm reflection, though he softens Burke's terror into spiritual reverence."
+      ],
+      "keyQuote": "And I have felt / A presence that disturbs me with the joy / Of elevated thoughts; a sense sublime"
+    },
+    {
+      "name": "Charlotte Brontë's Jane Eyre (1847) — The Red-Room & Thornfield's Fire",
+      "where": "Chapter 2 (The Red-Room) and Chapters 15/36 (Bertha Mason & the fire)",
+      "whatHappens": "Young Jane is locked alone in the dark, silent red-room where Mr. Reed died; later at Thornfield Hall, she hears eerie, unseen laughter in dark corridors before Bertha burns the mansion.",
+      "whyItMatters": [
+        "(1) Privation in the Red-Room: Jane's punishment packs all four of Burke's privations—Vacuity (empty room), Darkness (fading twilight), Solitude (locked alone), and Silence.",
+        "(2) Obscurity & Terror: The unseen ghost of Mr. Reed and the hidden, shadowy figure of Bertha Mason terrify Jane precisely because they remain obscure (Part 2, Sec III).",
+        "(3) Astonishment: Fear robs young Jane of reasoning until she faints—a textbook example of Burke's terror suspending the soul."
+      ],
+      "keyQuote": "My heart beat thick, my head grew hot; a sound filled my ears, which I deemed the rushing of wings"
+    },
+    {
+      "name": "John Milton's Paradise Lost, Book II (1667) — The Figure of Death",
+      "where": "Book II, lines 666–673 (cited directly by Burke in Part 2, Sec III)",
+      "whatHappens": "At the gates of Hell, Satan confronts a terrifying, shadowy monster—Death—whose body has no clear outline, yet wears a kingly crown.",
+      "whyItMatters": [
+        "(1) Obscurity Over Clarity: Burke explicitly praises this passage in Part 2, Sec III & IV because Milton keeps Death vague ('what seemed his head / The likeness of a kingly crown had on').",
+        "(2) Poetry vs. Painting: A painter drawing a skeleton looks neat and limited ('a little idea'), whereas Milton's uncertain words leave the reader's imagination trembling.",
+        "(3) Power & Darkness: Death's 'fierce' and 'terrible' power as 'black as night' combines Burke's power, darkness, and terror."
+      ],
+      "keyQuote": "The other shape, / If shape it might be called that shape had none"
+    },
+    {
+      "name": "Charles Dickens's Great Expectations (1861) — The Kentish Marshes",
+      "where": "Chapter 1 (The churchyard by the bleak marshes)",
+      "whatHappens": "Young orphan Pip stands alone among gravestones at dusk beside flat, misty marshes and the dark sea, when the escaped convict Magwitch suddenly leaps out and threatens his life.",
+      "whyItMatters": [
+        "(1) Privation & Vastness: The 'dark flat wilderness,' cold wind, and lonely graveyard combine Burke's Solitude, Darkness, and unbroken vastness.",
+        "(2) Terror & Power: Magwitch's sudden, violent grip and iron leg-chain represent raw, threatening power that robs Pip of reason.",
+        "(3) Safe Distance for Readers: Pip feels pure immediate terror, while the reader experiences the opening chapter as thrilling Gothic-tinged delight."
+      ],
+      "keyQuote": "the dark flat wilderness beyond the churchyard, intersected with dykes and mounds and gates"
+    },
+    {
+      "name": "John Keats's 'Ode to a Nightingale' (1819) — Darkling Woods vs. Beautiful Song",
+      "where": "Stanzas 5–8 ('I cannot see what flowers are at my feet' / 'forlorn')",
+      "whatHappens": "Listening to a bird in a pitch-dark forest, the speaker guesses the flowers by smell, longs for 'easeful Death,' and watches the bird's voice fade into boundless distance.",
+      "whyItMatters": [
+        "(1) Sublime vs. Beautiful: The bird's sweet, smooth melody belongs to Burke's Beautiful, while the pitch-dark forest and thoughts of Death enter Burke's Sublime.",
+        "(2) Obscurity & Darkness: 'I cannot see what flowers are at my feet' shows how blindness/darkness forces imagination to take over from clear sight.",
+        "(3) Infinity: The word 'forlorn' tolls like a bell (Burke's 'artificial infinite' of repeated sound), stretching the mind toward endlessness."
+      ],
+      "keyQuote": "Darkling I listen; and, for many a time / I have been half in love with easeful Death"
+    }
+  ],
+  "critics": [
+    {
+      "critic": "Longinus (1st century CE)",
+      "idea": "In On the Sublime (Peri Hypsous), Longinus defined the sublime as an elevated, noble style of language reflecting a writer's great soul.",
+      "useFor": "Contrast with Burke: Longinus locates the sublime in rhetoric and authorial greatness; Burke locates it in external objects, terror, and reader psychology."
+    },
+    {
+      "critic": "Horace (65–8 BCE)",
+      "idea": "In Ars Poetica, Horace argued that things seen with the eyes strike the mind more deeply than things merely heard.",
+      "useFor": "Burke directly rebuts Horace in Part 2, Sec IV to prove that obscure verbal poetry moves passions more than clear painting."
+    },
+    {
+      "critic": "Immanuel Kant (1724–1804)",
+      "idea": "In Observations (1764) and Critique of Judgment (1790), Kant praised Burke's empirical psychology but argued the sublime ultimately reveals the triumph of human reason over nature.",
+      "useFor": "Great conclusion point: Burke focuses on nerves and bodily fear; Kant shifts the sublime inward to moral reason."
+    },
+    {
+      "critic": "Samuel Johnson (1709–1784)",
+      "idea": "Called Burke's Enquiry 'an example of true criticism' (recorded in James Boswell's Life of Johnson, 1791).",
+      "useFor": "Quick authority quote showing how immediately respected Burke's treatise was in 18th-century Britain."
+    },
+    {
+      "critic": "Terry Eagleton (b. 1943)",
+      "idea": "In The Ideology of the Aesthetic (1990), Eagleton reads Burke's sublime as linked to power, authority, and masculine force, contrasting it with gentler, feminized beauty.",
+      "useFor": "Strong critical evaluation point for 20-mark essays on Burke's politics of aesthetics."
+    },
+    {
+      "critic": "Frances Ferguson (b. 1947)",
+      "idea": "In Solitude and the Sublime (1992), Ferguson explores how Burke's emphasis on solitude and individual fear shaped Romantic ideas of the isolated self.",
+      "useFor": "Useful modern critic for connecting Burke's 'Privation' (solitude) to Romantic poetry."
+    },
+    {
+      "critic": "Mary Wollstonecraft (1759–1797)",
+      "idea": "In A Vindication of the Rights of Men (1790) and A Vindication of the Rights of Woman (1792), Wollstonecraft critiqued Burke's gendered aesthetic binary, arguing that linking the Beautiful with female delicacy, weakness, and littleness traps women in subordination while reserving Sublime strength and dignity for men.",
+      "useFor": "Part 3, Section XXVII essays on the Sublime vs. Beautiful, 18th-century gender politics, and critical responses to Burke."
+    }
+  ],
+  "pyqs": [
+    {
+      "question": "“The passion caused by the great and sublime in nature, when those causes operate most powerfully, is Astonishment.” Explain with reference to context.",
+      "type": "Statement Analysis",
+      "part": "A",
+      "timesAsked": 1,
+      "papers": [
+        "PYQ I"
+      ],
+      "plan": [
+        "Identify: Edmund Burke, A Philosophical Enquiry (1757), Part 2, Section I.",
+        "Context: After defining the sublime through pain and safe distance in Part 1, Burke names its peak psychological effect.",
+        "Explain Astonishment: A state where all motions of the soul pause with horror, blocking reason and other thoughts.",
+        "Connect to Terror (Sec II): Fear robs the mind of acting and reasoning; lesser degrees are admiration, reverence, respect.",
+        "Conclude: Significance in shifting criticism from rules to reader psychology."
+      ],
+      "openingLine": "This defining statement opens Part 2, Section I ('Of the Passion Caused by the Sublime') of Edmund Burke's A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful (1757).",
+      "mustQuote": [
+        "all its motions are suspended, with some degree of horror",
+        "ruling principle of the sublime",
+        "robs the mind of all its powers of acting and reasoning",
+        "admiration, reverence, and respect"
+      ]
+    },
+    {
+      "question": "“Indeed terror is in all cases whatsoever, either more openly or latently the ruling principle of the sublime.” Discuss Burke’s notions of “terror” and “sublime” with reference to at least one literary text.",
+      "type": "Essay",
+      "part": "B",
+      "timesAsked": 1,
+      "papers": [
+        "PYQ I"
+      ],
+      "plan": [
+        "Intro: Situate Burke (1757) in 18th-century empiricism; contrast briefly with Longinus; state thesis on terror and safe distance.",
+        "Define Sublime & Delight: Part 1 Sec VII & XVIII—pain stronger than pleasure; immediate danger is terrible, distanced danger is 'delight.'",
+        "Terror & Astonishment: Part 2 Sec I–II—why terror is the ruling principle (openly or latently); Greek/Latin etymology.",
+        "How Terror Works: Obscurity (Sec III–IV, Poetry > Painting), Power (Sec V), Privation (Sec VI), Vastness & Infinity (Sec VII–VIII).",
+        "Literary Text Analysis: Detailed analysis of Mary Shelley's Frankenstein (Mont Blanc/Arctic + Creature) AND/OR Milton's Paradise Lost Book II (Death).",
+        "Critical Evaluation & Conclusion: Contrast with Beautiful (Part 3 Sec XXVII); Kant's later response; lasting impact on Gothic & Romantic literature."
+      ],
+      "openingLine": "In Part 2, Section II of A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful (1757), Edmund Burke makes a revolutionary claim that separates him from classical criticism: 'Indeed terror is in all cases whatsoever, either more openly or latently, the ruling principle of the sublime.'",
+      "mustQuote": [
+        "strongest emotion which the mind is capable of feeling",
+        "delight",
+        "A clear idea is therefore another name for a little idea",
+        "I know of nothing sublime which is not some modification of power",
+        "All general privations are great, because they are all terrible",
+        "delightful horror"
+      ]
+    }
+  ],
+  "likelyQuestions": [
+    {
+      "question": "Distinguish between 'delight' and 'positive pleasure' in Burke's A Philosophical Enquiry. Why is this distinction vital to his theory of the Sublime?",
+      "why": "Core Part 1 concept (Sec VII & XVIII) frequently tested as a 10-mark short note.",
+      "plan": [
+        "Define positive pleasure (society/beauty) vs. delight (removal/distancing of pain).",
+        "Explain the safe-distance rule (immediately terrible vs. delightful at a distance).",
+        "Show why self-preservation makes delight stronger than positive pleasure."
+      ]
+    },
+    {
+      "question": "Why does Burke argue that poetry is more powerful in arousing the passions than painting? Discuss with reference to 'Clearness' and 'Obscurity.'",
+      "why": "Part 2, Sec III–IV is one of Burke's most original literary arguments.",
+      "plan": [
+        "State Burke's reversal of Horace's Ars Poetica.",
+        "Explain 'A clear idea is therefore another name for a little idea.'",
+        "Use Milton's Death (Paradise Lost II) and the Book of Job as examples."
+      ]
+    },
+    {
+      "question": "Explain with reference to context: 'A clear idea is therefore another name for a little idea.'",
+      "why": "Classic 10-mark RTC quote from Part 2, Sec IV.",
+      "plan": [
+        "Identify Part 2, Sec IV of Enquiry (1757).",
+        "Contrast clarity (reason, fixed limits) with obscurity (imagination, infinity).",
+        "Link to poetry vs. painting."
+      ]
+    },
+    {
+      "question": "How does Burke compare and contrast the Sublime and the Beautiful in Part 3, Section XXVII?",
+      "why": "Directly covers the final prescribed section of the syllabus.",
+      "plan": [
+        "Contrast emotional roots: pain/self-preservation vs. pleasure/society.",
+        "Contrast physical traits: vast/rough/dark vs. small/smooth/light.",
+        "Explain why coexisting in one object does not merge them."
+      ]
+    },
+    {
+      "question": "Discuss 'Power' and 'Privation' as sources of the Sublime in Burke's Enquiry.",
+      "why": "Covers Part 2, Sec V–VI—essential building blocks of 20-mark essays.",
+      "plan": [
+        "Power (Sec V): wild vs. tamed animals, kings, God ('rejoice with trembling').",
+        "Privation (Sec VI): Vacuity, Darkness, Solitude, Silence + Virgil's Aeneid VI."
+      ]
+    },
+    {
+      "question": "How do 'Vastness' and 'Infinity' contribute to the experience of the Sublime? Can 'littleness' ever be sublime?",
+      "why": "Tests Part 2, Sec VII–VIII, including the tricky 'extreme littleness' point.",
+      "plan": [
+        "Vastness (Sec VII): depth > height > length (precipice example); unbroken surfaces.",
+        "Extreme littleness: microscopic scale defeating measurement.",
+        "Infinity (Sec VIII): 'delightful horror,' artificial infinite, and madness."
+      ]
+    },
+    {
+      "question": "Compare Edmund Burke's psychological theory of the Sublime with Longinus's classical view.",
+      "why": "Popular comparative question in DU Part B.",
+      "plan": [
+        "Longinus: elevated rhetoric, noble spirit, transport.",
+        "Burke: empirical psychology, terror, external nature, obscurity.",
+        "Show how Burke democratizes the sublime into universal nervous reactions."
+      ]
+    },
+    {
+      "question": "Explain with reference to context: 'All general privations are great, because they are all terrible; Vacuity, Darkness, Solitude, and Silence.'",
+      "why": "High-probability 10-mark RTC from Part 2, Sec VI.",
+      "plan": [
+        "Identify Part 2, Sec VI.",
+        "Explain each of the four privations and why absence creates vulnerability.",
+        "Cite Virgil's Aeneid VI or Gothic fiction."
+      ]
+    },
+    {
+      "question": "Discuss Burke's treatment of the Deity (God) in relation to Power and Terror.",
+      "why": "Specific point in Part 2, Sec V often asked to test close reading.",
+      "plan": [
+        "Refutation of calm-only views of God.",
+        "'If we rejoice, we rejoice with trembling' + biblical storms/burning bush.",
+        "Critique of 'primos in orbe deos fecit timor' (fear didn't invent religion, but accompanies reverence)."
+      ]
+    },
+    {
+      "question": "How did Burke's theory of the Sublime influence Romantic poetry and Gothic fiction? Illustrate with examples.",
+      "why": "Connects Unit I theory to Manish's DSC-7/DSC-8 literature papers.",
+      "plan": [
+        "Outline Burke's key triggers: terror, obscurity, vastness, privation.",
+        "Apply to Frankenstein (Mont Blanc/Arctic) and Jane Eyre (red-room) or Tintern Abbey."
+      ]
+    },
+    {
+      "question": "Explain with reference to context: 'I know of nothing sublime which is not some modification of power.'",
+      "why": "Key 10-mark RTC candidate from Part 2, Sec V.",
+      "plan": [
+        "Identify Part 2, Sec V.",
+        "Link power to pain, wild vs. useful animals, and political/divine majesty."
+      ]
+    },
+    {
+      "question": "Burke's theory of the Sublime is rooted in human psychology and physiology rather than neoclassical rules of art. Discuss with reference to the prescribed sections of A Philosophical Enquiry.",
+      "why": "Tests Burke's empirical shift from Longinian rhetoric/neoclassical rules to bodily nerves, terror, and psychological astonishment.",
+      "plan": [
+        "Contrast Longinus (rhetorical elevation) and neoclassical clarity with Burke's empirical focus on sensory experience.",
+        "Explain physiological basis: terror and vastness tighten nerves and create tension (Sublime), whereas beauty relaxes fibres (Beautiful).",
+        "Trace psychological passions: self-preservation, delight vs. positive pleasure, astonishment, and obscurity.",
+        "Conclude with Kant's praise of Burke's empirical psychology."
+      ]
+    },
+    {
+      "question": "Examine how Burke's distinction between the Sublime and the Beautiful in Part 3, Section XXVII reflects 18th-century gendered and aesthetic binaries.",
+      "why": "Classic DU honours essay angle linking Part 3 Sec XXVII contrasts to Mary Wollstonecraft's feminist critique.",
+      "plan": [
+        "Outline Part 3 Sec XXVII binaries: vast vs. small, rough vs. smooth, dark vs. bright, pain/terror vs. pleasure/love.",
+        "Show how Burke maps Sublime onto masculine power, authority, and awe, and Beauty onto feminine delicacy, softness, and fragility.",
+        "Cite Mary Wollstonecraft's critique (1790/1792) that this aestheticizes female weakness.",
+        "Note Burke's 'black and white' caveat: qualities may blend, yet remain distinct in nature."
+      ]
+    },
+    {
+      "question": "Explain with reference to context: 'It is our ignorance of things that causes all our admiration, and chiefly excites our passions.'",
+      "why": "High-yield Part 2 Sec IV extract testing why painters fail at terror while poetry succeeds.",
+      "plan": [
+        "Identify Part 2, Section IV (Clearness vs. Obscurity).",
+        "Explain why full knowledge cools passion while mystery fuels imagination.",
+        "Contrast painters failing at clear depictions of terrible/fanciful scenes with Milton's verbal obscurity."
+      ]
+    }
+  ],
+  "modelAnswers": [
+    {
+      "question": "“Indeed terror is in all cases whatsoever, either more openly or latently the ruling principle of the sublime.” Discuss Burke’s notions of “terror” and “sublime” with reference to at least one literary text.",
+      "type": "Essay",
+      "wordCount": 951,
+      "answer": "In Part 2, Section II of A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful (1757), Edmund Burke makes a bold psychological claim. He states: 'Indeed terror is in all cases whatsoever, either more openly or latently, the ruling principle of the sublime.' Writing as an empiricist (a thinker relying on sensory experience) like John Locke and David Hume, Burke shifted criticism away from classical style rules. Unlike Longinus, who linked the sublime to elevated rhetoric (persuasive language) and a noble spirit, Burke studied how human nerves and passions react to art and nature.\n\nFor Burke, the sublime is never gentle admiration. It is a thrilling encounter with danger kept at a safe distance. Both Mary Shelley's Frankenstein (1818) and John Milton's Paradise Lost (1667) vividly prove how this terror-driven sublime works in literature.\n\nTo see why terror rules the sublime, we must start with Part 1, Sections VII and XVIII ('The Recapitulation'). Burke divides human instincts into two drives: 'society' (love, sympathy, and pleasure) and 'self-preservation' (avoiding pain and death). Survival matters far more than comfort, so pain and danger are always stronger than pleasure. Anything terrible, or anything operating in a way 'analogous to terror,' therefore produces 'the strongest emotion which the mind is capable of feeling.'\n\nCrucially, Burke adds a 'safe distance' rule. When pain or danger presses too closely, it gives no aesthetic (art-related) joy and is 'simply terrible.' Only when viewed from safety—like watching a storm from indoors—does terror turn into 'delight.' Burke strictly separates 'delight' (the relief and awe felt when danger is held back) from 'positive pleasure' (enjoying beauty, sweetness, or love).\n\nIn Part 2, Sections I and II, Burke traces how this terror hits the mind. At full force, sublime causes trigger 'Astonishment,' defined as 'that state of the soul, in which all its motions are suspended, with some degree of horror.' Fear strips the mind of its power to act or reason, filling it completely with the threatening object. Milder encounters produce lesser feelings like admiration, reverence, and respect, while astonishment stands at the peak.\n\nBurke insists that terror works either 'openly' (before a wild beast or cliff edge) or 'latently' (quietly beneath our awe at a vast ocean). To prove that fear and wonder have always been twins, he cites ancient Greek and Latin etymology (word origins). In both classical languages, single words mean both terror and admiration.\n\nAcross Part 2, Sections III–VIII, Burke maps the key triggers that turn terror into sublimity. First is Obscurity (Sec III–IV): clear knowledge lets us measure a threat and calm down, while darkness makes the imagination fear the worst. Because words suggest without showing fixed borders, poetry moves passions far more than painting. Burke famously concludes that 'A clear idea is therefore another name for a little idea,' reversing Horace's rule in Ars Poetica.\n\nSecond is Power (Sec V): we only fear what can hurt us. Wild lions, tigers, and an all-powerful God ('if we rejoice, we rejoice with trembling') are sublime, whereas tamed, useful horses and oxen are not. Third is Privation (Sec VI): Vacuity, Darkness, Solitude, and Silence are 'great, because they are all terrible.'\n\nFourth are Vastness and Infinity (Sec VII–VIII), including deep precipices, extreme microscopic littleness, and endless horizons. Infinity fills the mind with 'delightful horror,' which Burke calls the truest test of the sublime. In Part 3, Section XXVII, Burke separates this rugged, dark, pain-based Sublime from the small, smooth, pleasure-based Beautiful.\n\nMary Shelley's Frankenstein (1818) is a textbook illustration of Burke's terror-driven sublime. First, its landscapes embody Vastness, Power, and Privation. In Volume 2, Victor climbs Mont Blanc and crosses the Mer de Glace, where 'vast and irregular plains of ice' and towering cliffs freeze him in astonishment. Later, the final chase across the Arctic wastes packs all four of Burke's privations—emptiness, darkness, solitude, and silence—into an endless horizon of 'delightful horror.'\n\nSecond, Shelley's Creature exemplifies Burke's Obscurity and Power. He rarely appears in calm daylight; instead, he emerges through lightning flashes, mist, and night, making him far more terrifying than a clearly drawn monster. His superhuman strength represents uncontrolled natural power that robs Victor of reason. Finally, Shelley preserves Burke's 'safe distance' through nested narration (a story inside a story): Victor suffers raw panic, while readers experience his terror safely through Robert Walton's letters.\n\nJohn Milton's Paradise Lost (Book II)—which Burke himself cites in Section III—confirms this same pattern. Milton's Death is a shadowy 'shape, / If shape it might be called that shape had none,' terrifying readers through verbal obscurity and darkness.\n\nTo conclude, Burke's theory of terror transformed aesthetics (the philosophy of art and beauty) by rooting art's deepest thrills in fear and human limits. Later, Immanuel Kant shifted the sublime inward toward moral reason, and Terry Eagleton questioned Burke's link between sublimity and masculine power. Yet Burke's framework remains unmatched for explaining why dark, vast, and terrifying literature—from Milton to Shelley—holds such lasting power over the imagination.\n\nCharlotte Brontë's Jane Eyre (1847) offers a second, equally powerful example of Burkean terror. When young Jane is locked in the red-room in Chapter 2, Brontë combines all four of Burke's privations: an empty chamber (Vacuity), fading twilight (Darkness), total isolation (Solitude), and eerie stillness (Silence). The unseen threat of Mr. Reed's ghost creates intense Obscurity, robbing Jane of reason until she faints in Astonishment—while the reader experiences this dread safely as Gothic delight.\n\nWordsworth's 'Tintern Abbey' (1798) also shows how Burke's 'latent' terror works in Romantic nature poetry. While the gentle orchards belong to the Beautiful, the 'steep and lofty cliffs' awaken a 'sense sublime,' proving that vastness and quiet awe can coexist with beauty without merging into one feeling."
+    },
+    {
+      "question": "How does Edmund Burke distinguish between the Sublime and the Beautiful, and what are the major sources of the Sublime in his Philosophical Enquiry?",
+      "type": "Essay",
+      "wordCount": 886,
+      "answer": "In the 18th century, critics often used 'sublime' and 'beautiful' loosely for anything impressive. In A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful (1757), Edmund Burke ends this confusion by dividing aesthetics (the philosophy of art and beauty) into two opposite emotional kingdoms. Writing as an empiricist (a thinker relying on sensory experience) like Locke and Hume, Burke studies how objects affect human nerves and passions. He concludes that the Sublime and the Beautiful are 'ideas of a very different nature, one being founded on pain, the other on pleasure.'\n\nBurke builds this contrast on two basic human instincts outlined in Part 1 (Sections VII and XVIII). The first instinct is 'society,' which governs companionship, sympathy (feeling what others feel), and love. Burke splits love into the 'society of sex' (love mixed with lust, aimed at human beauty) and the 'great society' (general tenderness toward people and animals). Beauty belongs to this social drive and creates 'positive pleasure'—a direct, relaxing sensation of warmth.\n\nThe second instinct is 'self-preservation,' which guards us against pain, danger, and death. The Sublime belongs to this survival drive. Because pain hits harder than pleasure, distanced danger creates 'delight,' an emotion far stronger than positive pleasure. Immediate danger, however, gives no delight and is 'simply terrible.'\n\nIn Part 3, Section XXVII ('The Sublime and Beautiful Compared'), Burke maps their physical opposites, using 'great' as a synonym for 'sublime.' Sublime objects are vast, rough, rugged, dark, gloomy, and massive, shocking the nerves into Astonishment. Beautiful objects are comparatively small, smooth, polished, delicate, light, and bright, relaxing the body with comfort.\n\nBurke admits that one scene can show both traits side by side—like gentle orchards beneath 'steep and lofty cliffs' in Wordsworth's 'Tintern Abbey.' Yet he insists they never merge into one emotion. Just as black and white stay separate on one canvas, pain-based sublimity and pleasure-based beauty remain distinct.\n\nAcross Part 2 (Sections I–VIII), Burke maps the major sources of this sublime astonishment. The first and ruling principle is Terror (Sec I–II). Fear robs the mind of all power to act and reason, freezing the soul in astonishment ('that state of the soul, in which all its motions are suspended, with some degree of horror'). Whether terror works openly or quietly ('latently'), it powers every sublime experience—a link Burke proves through Greek and Latin etymology (word origins) where single words mean both dread and admiration.\n\nThe second major source is Obscurity (Sec III–IV). Clear, bright objects let the mind measure their limits and stay calm, whereas hidden things force the imagination to fear the worst. Reversing Horace's Ars Poetica, Burke argues that poetry moves passions far more than painting. A painting fixes an image in clear lines—and 'A clear idea is therefore another name for a little idea'—while suggestive words (like Milton's Death in Paradise Lost, Book II, or the Book of Job) evoke boundless terror.\n\nThe third source is Power (Sec V). Because pain is always inflicted by a superior force, Burke declares: 'I know of nothing sublime which is not some modification of power.' Wild, untamed beasts like lions, tigers, and wolves are sublime, whereas strong but useful animals like horses, oxen, and dogs are not. Likewise, kings command 'dread majesty,' and even God's infinite might mixes joy with awe ('if we rejoice, we rejoice with trembling').\n\nThe fourth source is Privation (Sec VI)—the total absence of normal sensory comfort. Burke names four great privations: Vacuity (emptiness), Darkness, Solitude, and Silence, citing Virgil's shadowy underworld in Book VI of the Aeneid. Stripped of light, sound, and company, the mind feels exposed and terrified—a technique later used in Jane Eyre's red-room.\n\nFinally, Burke identifies Vastness and Infinity (Sec VII–VIII) as major sources of sublimity. Huge dimensions—especially deep precipices, where looking down strikes harder than looking up—overwhelm the eye, while unbroken surfaces look vaster than busy ones. Remarkably, Burke adds that 'the last extreme of littleness' (microscopic smallness) also feels sublime because it defeats measurement.\n\nInfinity, whether boundless space or an 'artificial infinite' of endlessly repeated pillars or tolling bells, fills the mind with 'delightful horror,' the truest test of the sublime. Praised by Samuel Johnson as 'an example of true criticism,' Burke's Enquiry transformed 18th-century aesthetics. By separating the smooth, small Beautiful from the vast, dark, powerful Sublime, Burke gave Romantic poets and Gothic novelists a clear psychological map of human awe.\n\nFinally, Burke's distinction also shapes how we read Gothic and Romantic literature. In Mary Shelley's Frankenstein (1818), Victor's encounter with the giant Creature on the icy slopes of Mont Blanc unites Vastness, rugged Power, and Darkness. At the same time, the Arctic wastes pack Vacuity, Darkness, Solitude, and Silence into a single terrifying horizon, while Walton's letters keep the reader at a safe distance.\n\nIn John Keats's 'Ode to a Nightingale' (1819), the bird's sweet, smooth song represents the Beautiful, whereas the pitch-dark forest ('I cannot see what flowers are at my feet') and the tolling word 'forlorn' ('artificial infinite') belong to the Sublime. Even today, critics like Terry Eagleton (The Ideology of the Aesthetic, 1990) debate the political link between Burke's powerful, masculine Sublime and gentler, feminized Beauty. Yet Immanuel Kant's Critique of Judgment (1790) still built directly on Burke's empirical foundation, proving how central this treatise remains to modern literary criticism."
+    },
+    {
+      "question": "“The passion caused by the great and sublime in nature, when those causes operate most powerfully, is Astonishment.” Explain with reference to context.",
+      "type": "Statement Analysis",
+      "wordCount": 308,
+      "answer": "This defining statement opens Part 2, Section I ('Of the Passion Caused by the Sublime') of Edmund Burke's A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful (1757). In Part 1, Burke proved that the sublime arises from pain and danger viewed from a safe distance, creating 'delight' rather than 'positive pleasure.' Now, in Part 2, he examines the exact mental state that sublime objects trigger in the observer.\n\nBurke names 'Astonishment' as the highest emotional effect of the sublime when its causes strike at full power. He defines astonishment as 'that state of the soul, in which all its motions are suspended, with some degree of horror.' Unlike gentle curiosity or polite praise, astonishment hits like a sudden mental freeze.\n\nThe mind becomes so completely filled with the vast or terrifying object that it cannot think of anything else or reason calmly. Instead of waiting for our logic, the sublime rushes in with irresistible force. Weaker encounters produce subordinate (lesser) degrees of this feeling—namely admiration, reverence, and respect—while astonishment stands at the peak.\n\nFour critical insights follow from this statement. First, Burke grounds aesthetics (the study of beauty and art) in empirical psychology (how human nerves react) rather than classical style rules. Second, by showing that astonishment stops mental motion, Burke challenges 18th-century Neoclassical (rule-bound, rationalist) faith in cool reason.\n\nThird, in Section II immediately following, Burke explains why astonishment freezes the mind: fear 'robs the mind of all its powers of acting and reasoning.' This makes terror 'the ruling principle of the sublime.' Fourth, this concept explains iconic scenes in Romantic and Gothic literature—like Victor Frankenstein standing speechless before Mont Blanc or Jane Eyre paralysed in the dark red-room.\n\nOverall, Burke's focus on astonishment captures the overwhelming, involuntary force of the sublime, marking a decisive shift toward reader-centred (audience-focused) criticism."
+    },
+    {
+      "question": "“A clear idea is therefore another name for a little idea.” Explain with reference to context.",
+      "type": "Statement Analysis",
+      "wordCount": 304,
+      "answer": "This sharp epigram (short, witty saying) appears in Part 2, Section IV of Edmund Burke's A Philosophical Enquiry (1757), 'Of the Difference Between Clearness and Obscurity with Regard to the Passions.' In Section III, Burke argued that obscurity is essential to make anything deeply terrible. Here, he compares visual clarity in painting with verbal obscurity in poetry.\n\nBurke makes this claim while challenging a famous classical rule from Horace's Ars Poetica—that what we see strikes us harder than what we hear. Burke reverses Horace by separating logical clarity from emotional power: 'It is one thing to make an idea clear, and another to make it affecting to the imagination.' When an idea is totally clear, the mind sees all its edges, measures its size, and feels superior to it. Anything so easily bounded cannot feel vast or terrifying—so a clear idea is simply a 'little idea.'\n\nThis insight carries four major consequences for literary criticism. First, it explains why Burke ranks poetry above painting: a painter who draws hell locks it into fixed shapes, which shrinks its terror. A poet, by contrast, uses suggestive, obscure words that let the reader's imagination run wild.\n\nSecond, Burke proves this with the biblical Book of Job (a shapeless night spirit) and Milton's Death in Paradise Lost (Book II), where uncertain words send a deeper chill than any picture. Third, it breaks with Enlightenment demands for neatness and lucidity, defending mystery as a source of greatness. Fourth, it anticipates Romantic poetics, where suggestion and infinity matter more than photographic realism.\n\nIn short, by equating total clarity with smallness, Burke crowns verbal obscurity as the secret engine of sublime poetry.\n\nIn a 10-mark exam answer, remember Burke's key contrast: painting locks hell or a monster into fixed borders, whereas poetry leaves the reader's imagination free to dread the infinite."
+    },
+    {
+      "question": "Write a short note on 'Delight' vs. 'Positive Pleasure' in Burke's Enquiry.",
+      "type": "Short note",
+      "wordCount": 207,
+      "answer": "(1) The Core Distinction: In Part 1, Sections VII and XVIII ('The Recapitulation') of A Philosophical Enquiry (1757), Edmund Burke draws a strict line between 'positive pleasure' and 'delight.' Positive pleasure is a direct, independent feeling caused by agreeable things—like sweetness, smooth beauty, or friendly company. 'Delight,' by contrast, is not pure pleasure at all; it is the intense relief felt when pain or danger is removed or kept at a distance.\n\n(2) Psychology and Safe Distance: Burke roots positive pleasure in 'society' (love, sympathy, and comfort—including the 'society of sex' and 'great society'). Delight, however, belongs to 'self-preservation' (surviving threats to life). Just as a severe toothache stopping feels sharper than eating ice cream, delight hits harder than positive pleasure. Yet if danger presses too closely, it gives no delight and is 'simply terrible'; only at a safe distance—like reading a tragedy—does terror turn into delight.\n\n(3) Why It Matters for Criticism: This distinction solves the central paradox (apparent contradiction) of the sublime: how can frightening art feel thrilling? By coining 'delight' as a technical term, Burke proves the sublime is never pretty or relaxing, cleanly separating pain-based sublimity from pleasure-based beauty. Without 'delight,' tragedies, Gothic novels, and dark poetry would be impossible to enjoy aesthetically."
+    },
+    {
+      "question": "Write a short note on 'Privation' and 'Infinity' as sources of the Sublime.",
+      "type": "Short note",
+      "wordCount": 201,
+      "answer": "(1) Privation (Part 2, Section VI): After active Power, Burke turns to how total absence terrifies the mind. 'Privation' means lacking something normally present—like light, sound, or human company. Burke declares: 'All general privations are great, because they are all terrible; Vacuity, Darkness, Solitude, and Silence.' Citing Virgil's Aeneid (Book VI) on the silent, shadowy underworld, Burke shows how emptiness leaves us exposed to unseen threats.\n\n(2) Infinity (Part 2, Section VIII): Infinity—boundlessness where the eye finds no end—fills the mind with 'delightful horror,' which Burke calls 'the truest test of the sublime.' Because the imagination cannot locate a border, it stretches endlessly. Through 'succession and uniformity'—repeating identical pillars or tolling bells—art creates an 'artificial infinite' that tricks the mind into expecting endless continuation. Burke even compares extreme fixation on one endless idea to madness.\n\n(3) Literary Legacy: Together, Privation and Infinity became the core toolkit of Romantic and Gothic writing. We see them in the silent Arctic wastes of Shelley's Frankenstein, the lonely marshes of Dickens's Great Expectations, and the dark red-room in Brontë's Jane Eyre. Burke's pairing of empty space and endless repetition gave later writers a practical psychological formula for turning ordinary settings into unforgettable scenes of awe."
+    }
+  ],
+  "examTips": [
+    "Scope Alert: Study ONLY Part 1 (Sec VII, XVIII), Part 2 (Sec I–VIII), and Part 3 (Sec XXVII). Do not waste revision time on unprescribed sections of the Enquiry.",
+    "Q4(b) Literary Text Rule: PYQ Q4(b) explicitly asks you to discuss Burke's 'terror' and 'sublime' WITH REFERENCE TO AT LEAST ONE LITERARY TEXT. Keep Frankenstein (Mont Blanc/Arctic), Milton's Death (Paradise Lost II), and Jane Eyre (red-room) ready.",
+    "SOL Bibliography Caveat: The SOL study material lists 'John Boswell' for Life of Johnson—the correct author is James Boswell (1791). You can mention Boswell accurately if you quote Samuel Johnson's praise ('an example of true criticism').",
+    "Never Confuse Delight & Pleasure: In every answer, state clearly that 'delight' comes from distanced pain/danger (self-preservation), while 'positive pleasure' comes from agreeable beauty (society).",
+    "5 Memory Hooks to Recall Fast: (1) Horror movie behind safe screen = Safe Distance/Delight; (2) Toothache stopping vs. ice cream = Delight vs. Positive Pleasure; (3) Foggy alley vs. bright classroom = Obscurity vs. Clearness; (4) Wild lion vs. farm horse = Sublime Power vs. Useful Strength; (5) Empty stadium at midnight = 4 Privations (Vacuity, Darkness, Solitude, Silence).",
+    "10-Mark RTC Formula: Use IDENTIFY (work, year, exact Part & Section) -> CONTEXT -> MEANING -> 4 numbered COMMENT points -> 1-line CONCLUSION."
+  ],
+  "quiz": [
+    {
+      "q": "In which year was Edmund Burke's A Philosophical Enquiry into the Origin of our Ideas of the Sublime and the Beautiful first published?",
+      "options": [
+        "1770",
+        "1757",
+        "1790",
+        "1748"
+      ],
+      "answer": 1,
+      "explain": "Burke published the Enquiry anonymously in 1757 (the same year Hume published 'Of the Standard of Taste').",
+      "topic": "Basics",
+      "level": "easy"
+    },
+    {
+      "q": "Which sections of Burke's Enquiry are prescribed in your DU DSC-9 syllabus?",
+      "options": [
+        "Part 2: I–VIII and Part 4: I–V",
+        "All 5 Parts in full",
+        "Part 1: I–V; Part 2: IX–XII",
+        "Part 1: VII, XVIII; Part 2: I–VIII; Part 3: XXVII"
+      ],
+      "answer": 3,
+      "explain": "Only Part 1 (Sec VII & XVIII), Part 2 (Sec I–VIII), and Part 3 (Sec XXVII) are prescribed.",
+      "topic": "Basics",
+      "level": "easy"
+    },
+    {
+      "q": "According to Burke in Part 1, Section VII, the Sublime is the strongest emotion the mind can feel because it is rooted in:",
+      "options": [
+        "Ideas of pain and danger",
+        "Comic surprise",
+        "Moral virtue",
+        "Harmony and symmetry"
+      ],
+      "answer": 0,
+      "explain": "Pain and danger are far stronger than pleasure, making them the source of the sublime.",
+      "topic": "The Sublime",
+      "level": "easy"
+    },
+    {
+      "q": "What happens when pain or danger presses 'too nearly' without safe distance?",
+      "options": [
+        "It becomes simply terrible and gives no delight",
+        "It turns into beauty",
+        "It creates positive pleasure",
+        "It triggers sympathy"
+      ],
+      "answer": 0,
+      "explain": "Burke states in Part 1, Sec VII that immediate danger is 'simply terrible' and incapable of giving delight.",
+      "topic": "Safe Distance",
+      "level": "easy"
+    },
+    {
+      "q": "Which term does Burke use for the feeling that accompanies the removal or distancing of pain?",
+      "options": [
+        "Delight",
+        "Sympathy",
+        "Lust",
+        "Positive pleasure"
+      ],
+      "answer": 0,
+      "explain": "In Part 1, Sec XVIII, Burke reserves 'Delight' for the sensation accompanying the removal of pain or danger.",
+      "topic": "Delight vs Pleasure",
+      "level": "easy"
+    },
+    {
+      "q": "In Part 1, Section XVIII, Burke links the 'society of sex' to:",
+      "options": [
+        "Pure terror and self-preservation",
+        "Religious trembling",
+        "Infinite darkness",
+        "Love mixed with lust, aimed at human beauty"
+      ],
+      "answer": 3,
+      "explain": "Burke distinguishes the 'society of sex' (love + lust) from the 'great society' (general affection without lust).",
+      "topic": "Recapitulation",
+      "level": "medium"
+    },
+    {
+      "q": "What passion does Burke say enables us to put ourselves in another person's shoes?",
+      "options": [
+        "Sympathy",
+        "Privation",
+        "Astonishment",
+        "Vastness"
+      ],
+      "answer": 0,
+      "explain": "In Part 1, Sec XVIII, Burke describes sympathy as sharing what others experience, causing pain or pleasure.",
+      "topic": "Recapitulation",
+      "level": "easy"
+    },
+    {
+      "q": "What is the highest passion caused by the sublime when its causes operate most powerfully (Part 2, Sec I)?",
+      "options": [
+        "Astonishment",
+        "Amusement",
+        "Curiosity",
+        "Melancholy"
+      ],
+      "answer": 0,
+      "explain": "Asked in PYQ Q1(b): Astonishment is the state of the soul in which all motions are suspended with some degree of horror.",
+      "topic": "Astonishment",
+      "level": "easy"
+    },
+    {
+      "q": "In Astonishment, what happens to the motions of the soul?",
+      "options": [
+        "They speed up with joy",
+        "They turn into calm reason",
+        "They are suspended, with some degree of horror",
+        "They dissolve into sleep"
+      ],
+      "answer": 2,
+      "explain": "Burke defines astonishment as 'that state of the soul, in which all its motions are suspended, with some degree of horror.'",
+      "topic": "Astonishment",
+      "level": "easy"
+    },
+    {
+      "q": "Which of these are the 'subordinate' (lesser) degrees of Astonishment mentioned by Burke?",
+      "options": [
+        "Envy, pride, and anger",
+        "Pity, lust, and grief",
+        "Laughter, wit, and irony",
+        "Admiration, reverence, and respect"
+      ],
+      "answer": 3,
+      "explain": "In Part 2, Sec I, Burke lists admiration, reverence, and respect as lesser degrees of the sublime passion.",
+      "topic": "Astonishment",
+      "level": "medium"
+    },
+    {
+      "q": "What does Burke call 'the ruling principle of the sublime' in Part 2, Section II?",
+      "options": [
+        "Symmetry",
+        "Terror",
+        "Clarity",
+        "Reason"
+      ],
+      "answer": 1,
+      "explain": "Asked in PYQ Q4(b): 'Indeed terror is in all cases whatsoever, either more openly or latently, the ruling principle of the sublime.'",
+      "topic": "Terror",
+      "level": "easy"
+    },
+    {
+      "q": "According to Burke, no passion so effectually robs the mind of all its powers of acting and reasoning as:",
+      "options": [
+        "Hope",
+        "Vanity",
+        "Fear",
+        "Love"
+      ],
+      "answer": 2,
+      "explain": "Fear anticipates pain and completely blocks rational action and thought (Part 2, Sec II).",
+      "topic": "Terror",
+      "level": "easy"
+    },
+    {
+      "q": "How does Burke use Greek and Latin in Part 2, Section II?",
+      "options": [
+        "To translate Longinus",
+        "To prove single words in both languages mean both terror and admiration",
+        "To show ancient poets hated terror",
+        "To argue Latin is better than English"
+      ],
+      "answer": 1,
+      "explain": "Burke uses etymology to show that terror and awe/admiration have always been closely linked in human minds.",
+      "topic": "Terror",
+      "level": "medium"
+    },
+    {
+      "q": "In Part 2, Section III, why does Burke say 'obscurity' is necessary to make anything very terrible?",
+      "options": [
+        "Because obscurity makes things look small",
+        "Because clear things are always ugly",
+        "Because when we know the full extent of a danger, much of our fear vanishes",
+        "Because dark ink is cheaper"
+      ],
+      "answer": 2,
+      "explain": "Once the mind measures a threat clearly, fear shrinks; obscurity lets the imagination dread the unknown.",
+      "topic": "Obscurity",
+      "level": "easy"
+    },
+    {
+      "q": "Which literary passage does Burke praise in Part 2, Section III as a supreme example of terrifying obscurity?",
+      "options": [
+        "Wordsworth's 'Tintern Abbey'",
+        "Milton's description of Death in Paradise Lost, Book II",
+        "Chaucer's Canterbury Tales",
+        "Pope's 'The Rape of the Lock'"
+      ],
+      "answer": 1,
+      "explain": "Burke praises Milton's dark, shapeless portrait of Death ('If shape it might be called that shape had none').",
+      "topic": "Obscurity",
+      "level": "easy"
+    },
+    {
+      "q": "In Part 2, Section IV, which classical critic's rule (that sight moves us more than hearing) does Burke challenge?",
+      "options": [
+        "Quintilian",
+        "Aristotle",
+        "Plato",
+        "Horace (Ars Poetica)"
+      ],
+      "answer": 3,
+      "explain": "Burke begins Part 2, Sec IV by quoting and rebutting Horace's Ars Poetica on sight vs. hearing.",
+      "topic": "Poetry vs Painting",
+      "level": "medium"
+    },
+    {
+      "q": "Complete Burke's famous epigram from Part 2, Section IV: 'A clear idea is therefore another name for a ___.'",
+      "options": [
+        "little idea",
+        "false idea",
+        "beautiful idea",
+        "great idea"
+      ],
+      "answer": 0,
+      "explain": "Anything completely clear is bounded and small; true greatness gestures toward the ungraspable.",
+      "topic": "Poetry vs Painting",
+      "level": "easy"
+    },
+    {
+      "q": "Why does Burke rank poetry above painting in arousing human passions?",
+      "options": [
+        "Poetry's verbal obscurity leaves room for imagination, whereas painting shows fixed, clear limits",
+        "Poetry is always shorter",
+        "Poetry uses brighter colours",
+        "Painting is too expensive"
+      ],
+      "answer": 0,
+      "explain": "Words suggest boundless feelings without locking the image into finite visual borders.",
+      "topic": "Poetry vs Painting",
+      "level": "medium"
+    },
+    {
+      "q": "Which biblical book does Burke quote in Part 2, Section IV to show words evoking more terror than painting?",
+      "options": [
+        "Ruth",
+        "Genesis",
+        "The Book of Job",
+        "Proverbs"
+      ],
+      "answer": 2,
+      "explain": "Burke cites the terrifying night-vision from the Book of Job ('a spirit passed before my face').",
+      "topic": "Poetry vs Painting",
+      "level": "medium"
+    },
+    {
+      "q": "In Part 2, Section V, Burke states: 'I know of nothing sublime which is not some modification of ___.'",
+      "options": [
+        "beauty",
+        "power",
+        "virtue",
+        "symmetry"
+      ],
+      "answer": 1,
+      "explain": "Pain is always caused by a superior force, making power a capital source of the sublime.",
+      "topic": "Power",
+      "level": "easy"
+    },
+    {
+      "q": "Why are a horse and an ox NOT sublime for Burke, even though they are huge and strong?",
+      "options": [
+        "They are too small",
+        "They live in dark forests",
+        "They are too colourful",
+        "Their strength is tamed and useful to humans, so they arouse no terror"
+      ],
+      "answer": 3,
+      "explain": "Useful, domesticated strength does not threaten us; wild animals like lions and wolves are sublime.",
+      "topic": "Power",
+      "level": "easy"
+    },
+    {
+      "q": "Which pair of animals correctly reflects Burke's contrast between sublime power and non-sublime strength?",
+      "options": [
+        "Dog (sublime) vs. Wolf (not sublime)",
+        "Ox (sublime) vs. Panther (not sublime)",
+        "Sheep (sublime) vs. Tiger (not sublime)",
+        "Wolf (sublime) vs. Dog (not sublime)"
+      ],
+      "answer": 3,
+      "explain": "Wolves are wild and threatening (sublime), whereas domesticated dogs are useful and friendly (not sublime).",
+      "topic": "Power",
+      "level": "easy"
+    },
+    {
+      "q": "What does Burke mean by quoting 'if we rejoice, we rejoice with trembling' in Part 2, Section V?",
+      "options": [
+        "Even joyful contemplation of God includes awe and fear of His infinite power",
+        "Happiness always causes physical illness",
+        "Kings should be feared more than God",
+        "Religion is purely frightening"
+      ],
+      "answer": 0,
+      "explain": "Burke refutes those who claim we can contemplate God without fear; infinite power always inspires trembling awe.",
+      "topic": "Power",
+      "level": "medium"
+    },
+    {
+      "q": "How does Burke react to the Latin maxim 'primos in orbe deos fecit timor' (fear first made gods in the world)?",
+      "options": [
+        "He says it applies only to animals",
+        "He attributes it to Longinus",
+        "He accepts it completely as the origin of religion",
+        "He rejects it as the origin of religion, but agrees it shows the close link between terror and reverence"
+      ],
+      "answer": 3,
+      "explain": "Burke denies that fear invented religion, yet agrees the maxim proves terror is woven into reverence.",
+      "topic": "Power",
+      "level": "hard"
+    },
+    {
+      "q": "Which four 'general privations' does Burke list as great and terrible in Part 2, Section VI?",
+      "options": [
+        "Height, Depth, Length, Width",
+        "Heat, Cold, Hunger, Thirst",
+        "Vacuity, Darkness, Solitude, Silence",
+        "Anger, Pride, Envy, Greed"
+      ],
+      "answer": 2,
+      "explain": "Burke states: 'All general privations are great, because they are all terrible; Vacuity, Darkness, Solitude, and Silence.'",
+      "topic": "Privation",
+      "level": "easy"
+    },
+    {
+      "q": "Which Roman poet does Burke quote in Part 2, Section VI to illustrate sublime privation?",
+      "options": [
+        "Virgil (Aeneid, Book VI)",
+        "Juvenal",
+        "Ovid",
+        "Catullus"
+      ],
+      "answer": 0,
+      "explain": "Burke quotes Virgil's description of the silent, shadowy entrance to Hell in Book VI of the Aeneid.",
+      "topic": "Privation",
+      "level": "medium"
+    },
+    {
+      "q": "In Part 2, Section VII ('Vastness'), how does Burke rank the three physical dimensions in sublime power?",
+      "options": [
+        "All three are equal",
+        "Height > Length > Depth",
+        "Depth > Height > Length",
+        "Length > Height > Depth"
+      ],
+      "answer": 2,
+      "explain": "Burke argues we are more struck looking down a precipice (depth) than looking up (height), and height beats horizontal length.",
+      "topic": "Vastness",
+      "level": "medium"
+    },
+    {
+      "q": "Why does looking down from a precipice strike us harder than looking up at an equal height?",
+      "options": [
+        "Looking down activates a physical fear of falling",
+        "Length is harder to see",
+        "The sky is too bright",
+        "Height is always beautiful"
+      ],
+      "answer": 0,
+      "explain": "Depth triggers immediate bodily terror of falling, proving terror's role in vastness.",
+      "topic": "Vastness",
+      "level": "easy"
+    },
+    {
+      "q": "What surprising claim does Burke make at the end of Part 2, Section VII ('Vastness')?",
+      "options": [
+        "Microscopes destroy poetry",
+        "The last extreme of littleness is in some measure sublime too",
+        "Small things are never interesting",
+        "Only oceans are truly vast"
+      ],
+      "answer": 1,
+      "explain": "Infinite smallness (microscopic scale) defeats human measurement just like vast galaxies, creating sublimity.",
+      "topic": "Vastness",
+      "level": "medium"
+    },
+    {
+      "q": "What phrase does Burke call 'the most genuine effect, and truest test of the sublime' in Part 2, Section VIII?",
+      "options": [
+        "Calm joy",
+        "Delightful horror",
+        "Positive pleasure",
+        "Moral clarity"
+      ],
+      "answer": 1,
+      "explain": "Infinity fills the mind with 'delightful horror,' the truest test of the sublime.",
+      "topic": "Infinity",
+      "level": "easy"
+    },
+    {
+      "q": "How does Burke link 'Infinity' to madness in Part 2, Section VIII?",
+      "options": [
+        "Mad people cannot see vast oceans",
+        "Madness is caused by reading too much poetry",
+        "Madness is a form of beauty",
+        "Both involve an extreme, unbroken obsession with a single idea or sensation"
+      ],
+      "answer": 3,
+      "explain": "Endless repetition or fixation on one idea pushes the senses to an extreme similar to madness.",
+      "topic": "Infinity",
+      "level": "hard"
+    },
+    {
+      "q": "In Part 3, Section XXVII, which set of qualities belongs to the Sublime?",
+      "options": [
+        "Small, smooth, bright, delicate",
+        "Clear, tiny, soft, joyful",
+        "Light, polished, curved, sweet",
+        "Vast, rough, rugged, dark, massive"
+      ],
+      "answer": 3,
+      "explain": "Burke contrasts the vast, rough, dark, massive Sublime with the small, smooth, light Beautiful.",
+      "topic": "Sublime vs Beautiful",
+      "level": "easy"
+    },
+    {
+      "q": "If both the Sublime and the Beautiful appear in the same object, what does Burke conclude (Part 3, Sec XXVII)?",
+      "options": [
+        "They merge into a single feeling",
+        "They remain ideas of a very different nature—one founded on pain, the other on pleasure",
+        "Beauty cancels out the sublime",
+        "The object becomes ugly"
+      ],
+      "answer": 1,
+      "explain": "Coexistence in one object does not blend them; pain-based awe and pleasure-based love stay separate.",
+      "topic": "Sublime vs Beautiful",
+      "level": "medium"
+    },
+    {
+      "q": "Which philosophical tradition does Edmund Burke belong to alongside Locke and Hume?",
+      "options": [
+        "Empiricism",
+        "Marxism",
+        "Rationalism",
+        "Deconstruction"
+      ],
+      "answer": 0,
+      "explain": "Burke is an empiricist, tracing aesthetic ideas to sensory experience rather than innate rules.",
+      "topic": "Context",
+      "level": "easy"
+    },
+    {
+      "q": "How does Burke's view of the Sublime differ from Longinus's On the Sublime?",
+      "options": [
+        "Longinus focused on elevated style and noble spirit; Burke focused on terror, external objects, and psychology",
+        "Both said terror is the ruling principle",
+        "Longinus focused on nature; Burke focused only on grammar",
+        "Burke wrote earlier than Longinus"
+      ],
+      "answer": 0,
+      "explain": "Longinus (1st c. CE) treated the sublime as rhetorical elevation; Burke grounded it in psychological terror.",
+      "topic": "Critics",
+      "level": "medium"
+    },
+    {
+      "q": "Which major 18th-century writer called Burke's Enquiry 'an example of true criticism'?",
+      "options": [
+        "Samuel Johnson",
+        "John Dryden",
+        "William Blake",
+        "Alexander Pope"
+      ],
+      "answer": 0,
+      "explain": "Samuel Johnson praised Burke's Enquiry as 'an example of true criticism' (recorded in Boswell's Life of Johnson).",
+      "topic": "Critics",
+      "level": "medium"
+    },
+    {
+      "q": "Which German philosopher was directly influenced by Burke's Enquiry in his Critique of Judgment (1790)?",
+      "options": [
+        "Immanuel Kant",
+        "Karl Marx",
+        "Friedrich Nietzsche",
+        "Georg Hegel"
+      ],
+      "answer": 0,
+      "explain": "Kant praised Burke's empirical psychology while shifting the sublime toward human moral reason.",
+      "topic": "Critics",
+      "level": "easy"
+    },
+    {
+      "q": "Which scene in Mary Shelley's Frankenstein best combines Burke's Vastness, Privation, and Infinity?",
+      "options": [
+        "Elizabeth's wedding dinner",
+        "Henry Clerval studying languages",
+        "The final chase across the silent, endless Arctic ice",
+        "Victor's childhood in Geneva"
+      ],
+      "answer": 2,
+      "explain": "The Arctic wastes unite emptiness, silence, solitude, and endlessness—textbook Burkean sublime.",
+      "topic": "Applications",
+      "level": "easy"
+    },
+    {
+      "q": "Why does Jane Eyre's imprisonment in the red-room illustrate Burke's 'Privation'?",
+      "options": [
+        "She is locked in emptiness, fading darkness, total solitude, and silence",
+        "She is surrounded by bright mirrors and music",
+        "She plays with a friendly dog",
+        "She reads a comic book"
+      ],
+      "answer": 0,
+      "explain": "The red-room packs all four of Burke's privations—Vacuity, Darkness, Solitude, and Silence.",
+      "topic": "Applications",
+      "level": "easy"
+    },
+    {
+      "q": "In Wordsworth's 'Tintern Abbey,' what demonstrates Burke's rule that the Sublime and Beautiful can coexist without merging?",
+      "options": [
+        "A description of a painting",
+        "Pastoral farms and orchards (Beautiful) beneath 'steep and lofty cliffs' (Sublime)",
+        "The poet's anger at his sister",
+        "The city streets of London"
+      ],
+      "answer": 1,
+      "explain": "Gentle orchards represent beauty while steep cliffs represent the rugged sublime in one scene.",
+      "topic": "Applications",
+      "level": "medium"
+    },
+    {
+      "q": "In Part 1, Section XVIII, what does Burke say about the pleasure arising from love?",
+      "options": [
+        "It belongs to self-preservation",
+        "It is often a mixed pleasure including a sense of loss, yet it is still not pain",
+        "It is always pure and painless",
+        "It is identical to terror"
+      ],
+      "answer": 1,
+      "explain": "Burke notes love's pleasure can include a sense of loss, yet remains distinct in nature from pain.",
+      "topic": "Recapitulation",
+      "level": "hard"
+    },
+    {
+      "q": "Which of the following is NOT one of Burke's four general privations?",
+      "options": [
+        "Solitude",
+        "Darkness",
+        "Vacuity",
+        "Ugliness"
+      ],
+      "answer": 3,
+      "explain": "The four privations in Part 2, Sec VI are Vacuity, Darkness, Solitude, and Silence.",
+      "topic": "Privation",
+      "level": "easy"
+    },
+    {
+      "q": "In Burke's view, why do smooth surfaces belong to Beauty rather than the Sublime?",
+      "options": [
+        "Smoothness reminds us of cliffs",
+        "Smooth things are always invisible",
+        "Smooth surfaces are terrifying",
+        "Smoothness relaxes the nerves and gives pleasure, whereas roughness jars them"
+      ],
+      "answer": 3,
+      "explain": "In Part 3, Sec XXVII, beauty is smooth and polished (pleasure), while the sublime is rough and rugged (pain/awe).",
+      "topic": "Sublime vs Beautiful",
+      "level": "medium"
+    },
+    {
+      "q": "What does Burke mean by 'artificial infinite'?",
+      "options": [
+        "A clear painting",
+        "A computer simulation",
+        "A fake mountain",
+        "Repeating identical shapes or sounds so the mind expects them to continue endlessly"
+      ],
+      "answer": 3,
+      "explain": "Succession and uniformity (like endless pillars or tolling bells) trick the mind into sensing infinity.",
+      "topic": "Infinity",
+      "level": "medium"
+    },
+    {
+      "q": "Which of Burke's political works later attacked the French Revolution?",
+      "options": [
+        "Reflections on the Revolution in France (1790)",
+        "A Vindication of Natural Society",
+        "Critique of Judgment",
+        "Of the Standard of Taste"
+      ],
+      "answer": 0,
+      "explain": "Burke wrote Reflections on the Revolution in France in 1790, defending tradition and monarchy.",
+      "topic": "Author",
+      "level": "easy"
+    },
+    {
+      "q": "Why does Burke say kings are often called 'dread majesty'?",
+      "options": [
+        "Because they wear bright clothes",
+        "Because they are gentle and small",
+        "Because they live in solitude",
+        "Because sovereign power carries the threat of punishment and terror"
+      ],
+      "answer": 3,
+      "explain": "In Part 2, Sec V, royal and military power are sublime because they can inflict pain or death.",
+      "topic": "Power",
+      "level": "easy"
+    },
+    {
+      "q": "In Burke's theory, what is the relationship between 'self-preservation' and 'delight'?",
+      "options": [
+        "Self-preservation causes lust",
+        "Self-preservation is the root of terror and distanced delight",
+        "Self-preservation only produces positive pleasure",
+        "Self-preservation has nothing to do with art"
+      ],
+      "answer": 1,
+      "explain": "Passions of self-preservation turn on pain and danger, producing delight when distanced.",
+      "topic": "The Sublime",
+      "level": "medium"
+    },
+    {
+      "q": "Why is an unbroken, uniform surface more sublime than a surface broken into many small parts?",
+      "options": [
+        "The eye slides across it without stopping, making it feel vaster",
+        "It is more colourful",
+        "It looks smaller",
+        "It is easier to paint"
+      ],
+      "answer": 0,
+      "explain": "In Part 2, Sec VII, unbroken continuity prevents the eye from finding resting points, increasing vastness.",
+      "topic": "Vastness",
+      "level": "hard"
+    },
+    {
+      "q": "Which modern critic in The Ideology of the Aesthetic (1990) connects Burke's sublime to power and authority?",
+      "options": [
+        "T. S. Eliot",
+        "Terry Eagleton",
+        "Cleanth Brooks",
+        "I. A. Richards"
+      ],
+      "answer": 1,
+      "explain": "Terry Eagleton analyzes the political and gendered dimensions of Burke's sublime-beautiful binary.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "In Part 2, Section III, why do despotic governments and pagan temples use secrecy and darkness?",
+      "options": [
+        "To increase awe and terror through obscurity",
+        "To look more beautiful",
+        "To help people reason clearly",
+        "To save candles"
+      ],
+      "answer": 0,
+      "explain": "Hiding rulers or idols in gloom prevents clear measurement and amplifies dread.",
+      "topic": "Obscurity",
+      "level": "medium"
+    },
+    {
+      "q": "Which statement best captures Burke's view of 'positive pleasure' vs. 'delight'?",
+      "options": [
+        "Positive pleasure is caused by terror",
+        "Positive pleasure needs no prior pain; delight depends on pain or danger being removed or distanced",
+        "Delight is weaker than positive pleasure",
+        "Both are identical feelings"
+      ],
+      "answer": 1,
+      "explain": "Positive pleasure is independent; delight is a relative sensation tied to the removal of pain.",
+      "topic": "Delight vs Pleasure",
+      "level": "medium"
+    },
+    {
+      "q": "In Great Expectations, what makes Pip's first meeting with Magwitch on the marshes sublime for the reader?",
+      "options": [
+        "The bleak, dark, lonely marshes combined with Magwitch's sudden threatening power—read from safety",
+        "Joe's comedy",
+        "Pip's smooth manners",
+        "The bright sunshine and cheerful music"
+      ],
+      "answer": 0,
+      "explain": "Dickens combines Burkean privation (darkness, solitude) with threatening power, buffered by reading distance.",
+      "topic": "Applications",
+      "level": "medium"
+    },
+    {
+      "q": "In Keats's 'Ode to a Nightingale,' which line best reflects Burke's idea of obscurity heightening imagination?",
+      "options": [
+        "'My heart aches'",
+        "'Already with thee!'",
+        "'Thou wast not born for death'",
+        "'I cannot see what flowers are at my feet'"
+      ],
+      "answer": 3,
+      "explain": "Darkness blocks clear sight, forcing the speaker's imagination to guess the flowers by scent.",
+      "topic": "Applications",
+      "level": "medium"
+    },
+    {
+      "q": "What does Burke mean when he says terror operates 'latently' in the sublime?",
+      "options": [
+        "It never actually exists",
+        "It only happens in sleep",
+        "It only happens in paintings",
+        "It works quietly beneath the surface even when we aren't screaming in panic"
+      ],
+      "answer": 3,
+      "explain": "Even quiet awe before a huge mountain or ocean carries a subtle, underlying sense of human vulnerability.",
+      "topic": "Terror",
+      "level": "medium"
+    },
+    {
+      "q": "According to Burke, which is stronger in human experience: the worst torment or the best pleasure?",
+      "options": [
+        "Neither affects the mind",
+        "The best pleasure",
+        "Both are equal",
+        "The worst torment"
+      ],
+      "answer": 3,
+      "explain": "In Part 1, Sec VII, Burke argues that pain and torment are always far more intense than any pleasure.",
+      "topic": "The Sublime",
+      "level": "easy"
+    },
+    {
+      "q": "Which of these is NOT a source of the sublime discussed in Part 2, Sections I–VIII?",
+      "options": [
+        "Terror",
+        "Delicate smoothness",
+        "Obscurity",
+        "Power"
+      ],
+      "answer": 1,
+      "explain": "Delicate smoothness belongs to the Beautiful (Part 3, Sec XXVII), not the Sublime.",
+      "topic": "Sublime vs Beautiful",
+      "level": "easy"
+    },
+    {
+      "q": "Who wrote Solitude and the Sublime (1992), exploring Burke's link between solitude and Romanticism?",
+      "options": [
+        "Frances Ferguson",
+        "David Hume",
+        "Virginia Woolf",
+        "Samuel Johnson"
+      ],
+      "answer": 0,
+      "explain": "Frances Ferguson's Solitude and the Sublime is cited in the SOL further reading list.",
+      "topic": "Critics",
+      "level": "hard"
+    },
+    {
+      "q": "In Part 2, Section V, how does God appear whenever He speaks in the Bible, according to Burke?",
+      "options": [
+        "Accompanied by terrifying natural phenomena like burning bushes and earthquakes",
+        "In complete silence and stillness",
+        "As a small bird",
+        "Surrounded by gentle flowers"
+      ],
+      "answer": 0,
+      "explain": "Burke cites biblical storms, quaking earth, and fire to show infinite power always inspires awe and fear.",
+      "topic": "Power",
+      "level": "easy"
+    },
+    {
+      "q": "Why does Burke use the term 'great' as a synonym for 'sublime' in Part 3, Section XXVII?",
+      "options": [
+        "Because Longinus told him to",
+        "To mean morally good",
+        "To emphasize physical scale and weight in contrast to small, delicate beauty",
+        "He forgot the word sublime"
+      ],
+      "answer": 2,
+      "explain": "Using 'great' highlights the physical vastness and mass of sublime objects against small beauty.",
+      "topic": "Sublime vs Beautiful",
+      "level": "medium"
+    },
+    {
+      "q": "What is the main shift Burke brought to 18th-century literary criticism?",
+      "options": [
+        "He argued taste is completely random",
+        "He invented the sonnet",
+        "He banned all poetry",
+        "He shifted focus from strict classical rules to psychological reader-response"
+      ],
+      "answer": 3,
+      "explain": "By studying how nerves, fear, and imagination react, Burke helped launch psychological aesthetics.",
+      "topic": "Context",
+      "level": "easy"
+    },
+    {
+      "q": "Which of the following is an accurate correction to a minor error in the SOL Unit 1 Burke bibliography?",
+      "options": [
+        "Life of Johnson was written by James Boswell, not 'John Boswell'",
+        "The Enquiry was written in 1920",
+        "Longinus lived in the 18th century",
+        "Burke was born in 1850"
+      ],
+      "answer": 0,
+      "explain": "The SOL bibliography lists 'John Boswell'—the actual author of Life of Johnson (1791) is James Boswell.",
+      "topic": "Exam Tips",
+      "level": "hard"
+    },
+    {
+      "q": "In Part 2, Section I, why does Astonishment prevent the mind from reasoning about the sublime object?",
+      "options": [
+        "Reason only works in darkness",
+        "The observer falls asleep",
+        "The object is too boring",
+        "The mind is so completely filled with the object that it cannot entertain any other thought"
+      ],
+      "answer": 3,
+      "explain": "Astonishment packs the entire mind with one overwhelming impression, suspending all other mental motions.",
+      "topic": "Astonishment",
+      "level": "medium"
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Burke's Enquiry: Publication year & prescribed sections?",
+      "back": "1757. Prescribed: Part 1 (Sec VII, XVIII); Part 2 (Sec I–VIII); Part 3 (Sec XXVII).",
+      "type": "basic"
+    },
+    {
+      "front": "What is the Sublime? (Part 1, Sec VII)",
+      "back": "The strongest emotion the mind can feel, caused by ideas of pain, danger, or terror viewed from a safe distance.",
+      "type": "concept"
+    },
+    {
+      "front": "What happens when danger presses too nearly?",
+      "back": "It gives NO delight and is 'simply terrible.' Safe distance is required for sublime delight.",
+      "type": "concept"
+    },
+    {
+      "front": "Delight vs. Positive Pleasure (Part 1, Sec XVIII)",
+      "back": "Positive pleasure comes from agreeable things (beauty/love). Delight is the relief/thrill from removing or distancing pain.",
+      "type": "concept"
+    },
+    {
+      "front": "Analogy for Delight vs. Positive Pleasure",
+      "back": "Eating ice cream = Positive Pleasure. A severe toothache suddenly stopping = Delight (stronger, rooted in pain).",
+      "type": "basic"
+    },
+    {
+      "front": "Two kinds of Society in Part 1, Sec XVIII",
+      "back": "(1) Society of sex (love + lust, aimed at human beauty); (2) Great society (general love/tenderness without lust).",
+      "type": "basic"
+    },
+    {
+      "front": "Sympathy (Part 1, Sec XVIII)",
+      "back": "Putting ourselves in another's shoes to feel what they feel—can produce either pain or pleasure.",
+      "type": "concept"
+    },
+    {
+      "front": "Astonishment (Part 2, Sec I — PYQ Q1b)",
+      "back": "The peak passion of the sublime: 'that state of the soul, in which all its motions are suspended, with some degree of horror.'",
+      "type": "quote"
+    },
+    {
+      "front": "Lesser degrees of Astonishment (Part 2, Sec I)",
+      "back": "Admiration, reverence, and respect.",
+      "type": "basic"
+    },
+    {
+      "front": "Terror (Part 2, Sec II — PYQ Q4b)",
+      "back": "'Indeed terror is in all cases whatsoever, either more openly or latently, the ruling principle of the sublime.'",
+      "type": "quote"
+    },
+    {
+      "front": "Why does fear paralyse the mind? (Part 2, Sec II)",
+      "back": "No passion so effectually robs the mind of all its powers of acting and reasoning as fear.",
+      "type": "concept"
+    },
+    {
+      "front": "Burke's etymological proof for Terror = Awe",
+      "back": "Ancient Greek and Latin use the exact same words to mean both terror and admiration/wonder.",
+      "type": "basic"
+    },
+    {
+      "front": "Obscurity (Part 2, Sec III)",
+      "back": "'To make any thing very terrible, obscurity seems in general to be necessary.' Clear knowledge shrinks fear.",
+      "type": "quote"
+    },
+    {
+      "front": "Burke's star example of Obscurity (Part 2, Sec III)",
+      "back": "Milton's shadowy, shapeless portrait of Death in Paradise Lost, Book II.",
+      "type": "apply"
+    },
+    {
+      "front": "Analogy for Obscurity vs. Clearness",
+      "back": "A brightly lit classroom = clear, zero fear. A dark, foggy alley = obscure, imagination fills it with terror.",
+      "type": "basic"
+    },
+    {
+      "front": "Clearness vs. Imagination (Part 2, Sec IV)",
+      "back": "'It is one thing to make an idea clear, and another to make it affecting to the imagination.'",
+      "type": "quote"
+    },
+    {
+      "front": "'A clear idea is therefore another name for a ___.'",
+      "back": "'...a little idea.' (Part 2, Sec IV — anything totally clear is bounded and small).",
+      "type": "quote"
+    },
+    {
+      "front": "Poetry vs. Painting (Part 2, Sec IV)",
+      "back": "Burke rebuts Horace's Ars Poetica: poetry's verbal obscurity moves passions more deeply than clear visual painting.",
+      "type": "concept"
+    },
+    {
+      "front": "Biblical example in Part 2, Sec IV",
+      "back": "The Book of Job's terrifying night-vision—words evoke dread no painter could capture.",
+      "type": "apply"
+    },
+    {
+      "front": "Power (Part 2, Sec V)",
+      "back": "'I know of nothing sublime which is not some modification of power.' Pain comes from superior force.",
+      "type": "quote"
+    },
+    {
+      "front": "Wild vs. Tamed Animals (Part 2, Sec V)",
+      "back": "Lions, tigers, wolves = sublime (threatening power). Horses, oxen, dogs = NOT sublime (useful, tamed).",
+      "type": "basic"
+    },
+    {
+      "front": "Kings and Power (Part 2, Sec V)",
+      "back": "Rulers are called 'dread majesty' because sovereign/military power carries the threat of terror.",
+      "type": "basic"
+    },
+    {
+      "front": "God and Power (Part 2, Sec V)",
+      "back": "'If we rejoice, we rejoice with trembling'—infinite divine power always includes awe and fear (biblical earthquakes/fire).",
+      "type": "quote"
+    },
+    {
+      "front": "Latin maxim on fear & gods (Part 2, Sec V)",
+      "back": "'Primos in orbe deos fecit timor'—wrong that fear invented religion, right that terror is tied to reverence.",
+      "type": "basic"
+    },
+    {
+      "front": "Privation (Part 2, Sec VI)",
+      "back": "'All general privations are great, because they are all terrible; Vacuity, Darkness, Solitude, and Silence.'",
+      "type": "quote"
+    },
+    {
+      "front": "Classical example of Privation (Part 2, Sec VI)",
+      "back": "Virgil's Aeneid, Book VI—the silent, shadowy mouth of Hell.",
+      "type": "apply"
+    },
+    {
+      "front": "Analogy for the 4 Privations",
+      "back": "Standing alone at midnight in an empty, pitch-dark, dead-silent football stadium.",
+      "type": "basic"
+    },
+    {
+      "front": "Vastness: Dimension ranking (Part 2, Sec VII)",
+      "back": "Depth > Height > Length. Looking down from a precipice strikes harder than looking up.",
+      "type": "concept"
+    },
+    {
+      "front": "Can smallness be sublime? (Part 2, Sec VII)",
+      "back": "Yes: 'the last extreme of littleness is in some measure sublime likewise' (microscopic scale baffles the mind).",
+      "type": "concept"
+    },
+    {
+      "front": "Infinity (Part 2, Sec VIII)",
+      "back": "Fills the mind with 'delightful horror, which is the most genuine effect, and truest test of the sublime.'",
+      "type": "quote"
+    },
+    {
+      "front": "Artificial Infinite (Part 2, Sec VIII)",
+      "back": "Succession and uniformity (endless pillars or tolling bells) trick the mind into sensing infinity.",
+      "type": "concept"
+    },
+    {
+      "front": "Infinity and Madness (Part 2, Sec VIII)",
+      "back": "Burke compares unbroken mental fixation on one endless idea to madness.",
+      "type": "basic"
+    },
+    {
+      "front": "Sublime vs. Beautiful: Physical traits (Part 3, Sec XXVII)",
+      "back": "Sublime = vast, rough, rugged, dark, massive. Beautiful = small, smooth, polished, light, delicate.",
+      "type": "concept"
+    },
+    {
+      "front": "Sublime vs. Beautiful: Emotional roots (Part 3, Sec XXVII)",
+      "back": "'Ideas of a very different nature, one being founded on pain, the other on pleasure.'",
+      "type": "quote"
+    },
+    {
+      "front": "Can Sublime and Beautiful appear in one object?",
+      "back": "Yes, but they remain completely separate, unmixed ideas (like black and white on one canvas).",
+      "type": "basic"
+    },
+    {
+      "front": "Burke vs. Longinus",
+      "back": "Longinus (1st c. CE): sublime = elevated style & noble spirit. Burke (1757): sublime = terror, external nature, & psychology.",
+      "type": "critic"
+    },
+    {
+      "front": "Burke vs. Kant",
+      "back": "Burke: empirical psychology & bodily fear. Kant (1790): sublime reveals human reason's triumph over nature.",
+      "type": "critic"
+    },
+    {
+      "front": "Samuel Johnson on Burke",
+      "back": "Called Burke's Enquiry 'an example of true criticism' (recorded in James Boswell's Life of Johnson).",
+      "type": "critic"
+    },
+    {
+      "front": "Terry Eagleton on Burke",
+      "back": "In The Ideology of the Aesthetic (1990), links Burke's sublime to power/authority vs. feminized beauty.",
+      "type": "critic"
+    },
+    {
+      "front": "Frances Ferguson on Burke",
+      "back": "In Solitude and the Sublime (1992), connects Burke's solitude/fear to Romantic individualism.",
+      "type": "critic"
+    },
+    {
+      "front": "Apply Burke to Frankenstein (Mont Blanc / Arctic)",
+      "back": "Vastness, rugged power, and the Arctic's 4 privations; Creature's obscurity; readers enjoy terror via Walton's safe distance.",
+      "type": "apply"
+    },
+    {
+      "front": "Apply Burke to Tintern Abbey",
+      "back": "Orchards (Beautiful) + 'steep and lofty cliffs' (Sublime) coexist in one scene; solitude & 'sense sublime.'",
+      "type": "apply"
+    },
+    {
+      "front": "Apply Burke to Jane Eyre (Red-Room)",
+      "back": "All 4 privations (Vacuity, Darkness, Solitude, Silence) + obscure ghost terror causing Astonishment/fainting.",
+      "type": "apply"
+    },
+    {
+      "front": "Apply Burke to Great Expectations (Marshes)",
+      "back": "Dark, flat, lonely marshes (Privation + Vastness) + Magwitch's sudden threatening power.",
+      "type": "apply"
+    },
+    {
+      "front": "Apply Burke to Keats's 'Ode to a Nightingale'",
+      "back": "Sweet song (Beautiful) vs. pitch-dark woods ('cannot see what flowers') & 'forlorn' tolling like a bell (Artificial Infinite).",
+      "type": "apply"
+    },
+    {
+      "front": "Burke's philosophical tradition",
+      "back": "18th-century British Empiricism (with Locke and Hume): knowledge and taste come from sensory experience.",
+      "type": "basic"
+    },
+    {
+      "front": "Burke's two key political works",
+      "back": "A Vindication of Natural Society (1756) and Reflections on the Revolution in France (1790).",
+      "type": "basic"
+    },
+    {
+      "front": "Which passion is stronger: self-preservation or society?",
+      "back": "Self-preservation (pain/death), which is why the sublime is stronger than beauty.",
+      "type": "basic"
+    },
+    {
+      "front": "Quote: Burke's opening definition of the Sublime",
+      "back": "'Whatever is fitted in any sort to excite the ideas of pain, and danger... or operates in a manner analogous to terror, is a source of the sublime.'",
+      "type": "quote"
+    },
+    {
+      "front": "Quote: Safe distance rule (Part 1, Sec VII)",
+      "back": "'When danger or pain press too nearly, they are incapable of giving any delight... but at certain distances... they are delightful.'",
+      "type": "quote"
+    },
+    {
+      "front": "Quote: Precipice vs. Height (Part 2, Sec VII)",
+      "back": "'We are more struck at looking down from a precipice, than at looking up at an object of an equal height.'",
+      "type": "quote"
+    },
+    {
+      "front": "Quote: Poetry's superiority (Part 2, Sec IV)",
+      "back": "'Poetry, with all its obscurity, has a more general as well as a more powerful dominion over the passions than the other art.'",
+      "type": "quote"
+    },
+    {
+      "front": "Why do unbroken surfaces look vaster?",
+      "back": "The eye slides across without finding resting points, stretching the sense of scale (Part 2, Sec VII).",
+      "type": "basic"
+    },
+    {
+      "front": "What does 'latently' mean in PYQ Q4b?",
+      "back": "Hidden or quietly lurking beneath the surface (even calm awe before an ocean hides human vulnerability).",
+      "type": "basic"
+    },
+    {
+      "front": "Why is smoothness linked to Beauty?",
+      "back": "Smooth surfaces relax the nerves and give comfort; rough, jagged surfaces jar the nerves (Sublime).",
+      "type": "basic"
+    },
+    {
+      "front": "What is the SOL bibliography typo to watch out for?",
+      "back": "SOL says 'John Boswell' for Life of Johnson; the real author is James Boswell (1791).",
+      "type": "basic"
+    },
+    {
+      "front": "How did Burke influence Gothic fiction?",
+      "back": "His rules of terror, obscurity, darkness, solitude, and silence became the blueprint for Gothic castles and monsters.",
+      "type": "concept"
+    },
+    {
+      "front": "What is the 'positive pleasure' of love mixed with?",
+      "back": "Burke notes in Part 1, Sec XVIII that love's pleasure often includes a sense of loss, yet it is still not pain.",
+      "type": "basic"
+    },
+    {
+      "front": "Why did Burke write the Enquiry?",
+      "back": "To trace aesthetic ideas (Sublime and Beautiful) back to human senses, nerves, and passions using empirical observation.",
+      "type": "basic"
+    },
+    {
+      "front": "What is the 4-part structure of an RTC COMMENT?",
+      "back": "(1) Core concept, (2) Philosophical/psychological logic, (3) Contrast or literary example, (4) Influence/legacy.",
+      "type": "basic"
+    }
+  ]
+}
